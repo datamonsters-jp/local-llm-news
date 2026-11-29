@@ -1,9 +1,11 @@
 {
-  "updated": "2026.11.29",
+  "updated": "2026.11.30",
   "ticker": [
-    "⚡ 中国AIモデル、西側に最大9か月遅れの懸念",
-    "🟢 Ollama v0.40.19公開、履歴処理を高速化",
-    "🔥 GGUFモデルにトロイ、Hugging Faceで発見"
+    "⚡ Sber、GigaChat 4をMITで公開",
+    "🟢 中国AIモデル、最大9か月遅れの懸念も",
+    "🔥 Ollama v0.40.19、履歴処理を高速化",
+    "💾 435KBモデルがフロッピー1枚でMS-DOS動作",
+    "🖥️ Baidu、ERNIE 5.5 Flash重みを公開"
   ],
   "ranking_general": [
     {
@@ -531,19 +533,33 @@
     }
   ],
   "featured": {
-    "tag": "trend",
-    "date": "2026.11.28",
-    "title": "中国のAIモデル、最大9か月遅れの懸念 輸出規制強化で開発遅延",
-    "summary": "アジアのデータセンターが中国企業への計算能力貸し出しの抜け穴が閉じられ、中国のAIモデルが西側勢に最大9か月遅れる可能性が報じられた。9月にMozillaはオープンウェイトモデルが3〜6か月遅れていると推計。Zhipu AIはアクセラレータへのアクセス減少でリリース延期とされ、DeepSeekはHuaweiのAscendチップ採用とCANNへの移植を進めている。",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/beijings-ai-ambitions-are-under-threat-as-models-may-fall-behind-by-up-to-nine-months-versus-competitors-chinese-ai-labs-are-under-heavy-fire-from-export-controls-maturing-chip-stacks-and-a-distillation-crackdown"
+    "tag": "model",
+    "date": "2026.11.22",
+    "title": "Sberが708B・100万トークン対応の「GigaChat 4」をMITライセンスで公開",
+    "summary": "Sberが新世代オープンウェイトモデル「GigaChat 4」をHugging Face上でMITライセンスで公開しました。総708B（アクティブ41B）と37B（アクティブ3.8B）の2種類で、いずれも100万トークンのコンテキストに対応。Gated DeltaNetとDeepSeek Sparse Attentionを組み合わせたハイブリッド構造で、即答・推論モードを単一モデルで切り替え可能です。",
+    "url": "https://note.com/gifted_snail5503/n/n10a9b3b10acc"
   },
   "articles": [
+    {
+      "tag": "trend",
+      "date": "2026.11.28",
+      "title": "中国のAIモデル、最大9か月遅れの懸念 輸出規制強化で開発遅延",
+      "summary": "アジアのデータセンターが中国企業への計算能力貸し出しの抜け穴が閉じられ、中国のAIモデルが西側勢に最大9か月遅れる可能性が報じられた。9月にMozillaはオープンウェイトモデルが3〜6か月遅れていると推計。Zhipu AIはアクセラレータへのアクセス減少でリリース延期とされ、DeepSeekはHuaweiのAscendチップ採用とCANNへの移植を進めている。",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/beijings-ai-ambitions-are-under-threat-as-models-may-fall-behind-by-up-to-nine-months-versus-competitors-chinese-ai-labs-are-under-heavy-fire-from-export-controls-maturing-chip-stacks-and-a-distillation-crackdown"
+    },
     {
       "tag": "tool",
       "date": "2026.11.27",
       "title": "Ollama v0.40.19リリース: 推論履歴処理の高速化とMLX改善",
       "summary": "Ollama v0.40.19が公開。inkling2で短い履歴の高速化、ドラフト提案、会話スナップショットに対応。mlxrunnerでEngram履歴バッファをコンパクト化し、llama-serverを更新した。",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0"
+    },
+    {
+      "tag": "model",
+      "date": "2026.11.26",
+      "title": "435KBのAIモデル「Tiny 2.1」がフロッピー1枚に収まりMS-DOSで動作",
+      "summary": "開発者WollyMonjacが、1.44MBフロッピーに収まる質問応答モデル「Tiny 2.1」を公開。36.7万パラメータ、8ビット量子化で、MS-DOS上の486DXやPentiumで動作し、テスト精度は約61%。",
+      "url": "https://tech.yahoo.com/ai/deals/articles/developer-fits-entire-ai-model-172418719.html"
     },
     {
       "tag": "research",
@@ -581,32 +597,18 @@
       "url": "https://tech.yahoo.com/ai/gemini/articles/chinas-google-just-released-fast-223809479.html"
     },
     {
+      "tag": "model",
+      "date": "2026.11.25",
+      "title": "NVIDIA、画像生成MoE「Nemotron-Labs-Image-30B-A3B」の重みを公開",
+      "summary": "NVIDIAが自己回帰型画像生成モデルNemotron-Labs-Image-30B-A3BのオープンウェイトをHugging Faceで公開。総30B・アクティブ3BのMoEで、GPT Image 2を上回るベンチマーク結果も報告されています。",
+      "url": "https://wccftech.com/nvidia-quietly-releases-open-weights-for-nemotron-labs-image-30b-a3b/"
+    },
+    {
       "tag": "trend",
       "date": "2026.11.25",
-      "title": "中国産GPUが推論業務で本格商用化: 摩爾線程など3社が黒字達成",
-      "summary": "2026年第三四半期、摩爾線程が単季売上15.52億元、沐曦股份が15億元、寒武紀が単季純利益14.04億元を計上。京東雲は10万卡規模の国産GPUクラスタで推論業務を全面稼働、コストは海外算力より3割以上安いという。",
-      "url": "https://news.china.com/socialgd/10000169/20261125/49907620.html"
-    },
-    {
-      "tag": "research",
-      "date": "2026.11.25",
-      "title": "Inkling 2 MiniをRTX PRO 6000 1枚で最適化、デコード速度+40%",
-      "summary": "Hugging Faceがコーディングエージェントに推論最適化を任せ、RTX PRO 6000 96GB 1枚でInkling 2 Miniの推論を最適化。46回のベンチマークでデコード速度が136→190.6 tok/s（+40%）…",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
-    },
-    {
-      "tag": "research",
-      "date": "2026.11.24",
-      "title": "ローカルAIのプライバシー実測: Ollama・LM Studio・llama.cppの通信を監視",
-      "summary": "kingy.aiがMac上で3ツールの通信を毎秒4回記録。プロンプト処理中の外部接続は皆無だったが、LM Studioは起動直後に更新確認で接続、Ollamaも起動時にollama.comへ接続。llama.cppは外部接続なし。",
-      "url": "https://kingy.ai/blog/is-local-ai-private/"
-    },
-    {
-      "tag": "model",
-      "date": "2026.11.24",
-      "title": "MemTensor、554Bメモリネイティブモデル「MemT-1.0-Pro」を公開",
-      "summary": "MemTensorがNVIDIAと共同開発したメモリネイティブモデルMemT-1.0-Proを公開・オープンソース化。総5540億・アクティブ590億パラメータで、履歴情報の保存・更新・検索を学習で獲得し、Flash比で記憶ベンチのスコアを向上した。",
-      "url": "https://pr.valdostadailytimes.com/article/MemTensor-Releases-and-Open-Sources-MemT-10-Pro-a-554B-Memory-Native-Model/6b050465bde2404dafe2214a"
+      "title": "ATOK PassportにローカルLLM搭載の新変換エンジン、2027年2月提供開始",
+      "summary": "ジャストシステムは11月25日、「ATOK Passport」にローカルLLMを取り入れた新変換エンジン「ATOKインテグレーションエンジン」を搭載し、2027年2月1日より提供開始すると発表。文書から辞書を自動作成する機能も搭載。",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2159997.html"
     }
   ]
 }
