@@ -1,5 +1,5 @@
 {
-  "updated": "2026.11.30",
+  "updated": "2026.12.01",
   "ticker": [
     "⚡ Sber、GigaChat 4をMITで公開",
     "🟢 中国AIモデル、最大9か月遅れの懸念も",
@@ -533,13 +533,41 @@
     }
   ],
   "featured": {
-    "tag": "model",
-    "date": "2026.11.22",
-    "title": "Sberが708B・100万トークン対応の「GigaChat 4」をMITライセンスで公開",
-    "summary": "Sberが新世代オープンウェイトモデル「GigaChat 4」をHugging Face上でMITライセンスで公開しました。総708B（アクティブ41B）と37B（アクティブ3.8B）の2種類で、いずれも100万トークンのコンテキストに対応。Gated DeltaNetとDeepSeek Sparse Attentionを組み合わせたハイブリッド構造で、即答・推論モードを単一モデルで切り替え可能です。",
-    "url": "https://note.com/gifted_snail5503/n/n10a9b3b10acc"
+    "tag": "research",
+    "date": "2026.12.01",
+    "title": "分析: オープンウェイト推論モデルの能力、固定パープレキシティで52%の速度で向上",
+    "summary": "19のオープンウェイト推論モデルを対象とした新しい分析によると、ベースモデルのパープレキシティを固定した条件下で、Epoch Capabilities Indexのスコアはオープンウェイトのフロンティアと同じ速度の52%（95%信頼区間: 35〜75）で向上していると推定されたと発表がありました。オープンウェイトモデルの能力向上のペースを定量的に評価する分析として注目されます。",
+    "url": "https://letsdatascience.com/news/open-weight-models-improve-52-as-fast-at-fixed-perplexity-13f057ad"
   },
   "articles": [
+    {
+      "tag": "model",
+      "date": "2026.11.30",
+      "title": "Mistral AI、マルチモーダル埋め込みモデル「Clipstral」をApache 2.0で公開",
+      "summary": "Mistral AIが画像・動画・多言語テキストを単一の共有空間に埋め込む12億パラメータのオープンウェイトモデル「Clipstral」を発表。Apache 2.0で公開され、オンプレミス実行も可能。ゼロショット分類やマルチモーダル検索で高い性能を示すという。",
+      "url": "https://cryptobriefing.com/mistral-clipstral-multimodal-embedding-model/"
+    },
+    {
+      "tag": "tool",
+      "date": "2026.11.30",
+      "title": "24KBのアセンブリ製LLMシステム「llm.asm」、Qwen3-0.6Bでllama.cpp超え",
+      "summary": "Alexey Fateev氏がアセンブラ製24KBシステム「llm.asm」を公開。Qwen3-0.6B（Q8_0）をAMD EPYC 7642で動かし、仮想4CPUで78.89トークン/秒、llama.cpp比約54%高速と報告。",
+      "url": "https://fomoera.com/qwen3-sistema-24-kb-llm-asm/"
+    },
+    {
+      "tag": "trend",
+      "date": "2026.11.30",
+      "title": "Reflection AI、Beam向け安全ベンチマークとガード2種を公開しNISTに標準策定を提案",
+      "summary": "Reflection AIがBeamモデル向けの安全ベンチマークと保護機能2種を公開。サイバー悪用を検知するIris Cyber Probeは35万パラメータで有害セッションの93.1%を検知。",
+      "url": "https://siliconangle.com/2026/11/30/reflection-ai-releases-beam-safety-benchmark-and-safeguards-pitches-nist-on-open-weight-standards/"
+    },
+    {
+      "tag": "model",
+      "date": "2026.11.28",
+      "title": "Inkling 2 Mini登場: ローカル向け20GB AIモデル",
+      "summary": "ローカルで動かす20GBのAIモデル「Inkling 2 Mini」が登場。また、別のPiアダプターを使ったコーディングテストの設定では、共同で解くタスクにおいて生成トークン数が37〜47%削減されたと報告されています。",
+      "url": "https://bitcoinfoundation.org/news/ai/what-is-inkling-2-mini-a-20gb-ai-model-built-for-local-use/"
+    },
     {
       "tag": "trend",
       "date": "2026.11.28",
@@ -581,34 +609,6 @@
       "title": "Qwen3.8-27Bを三値量子化した「Ternary Bonsai 2.5 27B」公開",
       "summary": "PrismMLが11月24日、Qwen3.8-27Bを三値量子化した「Ternary Bonsai 2.5 27B」を公開。サイズは約54GBから最小約6GBに圧縮され、汎用性能は約97%を維持。内蔵GPUでも動作報告がある。",
       "url": "https://note.com/gyokuto15/n/nf474a6a42cc7?hl=en"
-    },
-    {
-      "tag": "research",
-      "date": "2026.11.26",
-      "title": "llama.cpp、AMD Ryzen/Radeon向けベンチマークダッシュボードを公開",
-      "summary": "ggml-orgがHugging Faceでllama.cpp×AMDベンチマークダッシュボードを公開。Radeon 8060SやAI Pro R9700SでのPP512・TG128性能をモデル・量子化・ビルド別に比較できる。",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-    },
-    {
-      "tag": "model",
-      "date": "2026.11.26",
-      "title": "Baidu、ERNIE 5.5 Flash Previewの重みをApache 2.0で公開",
-      "summary": "Baiduが高速推論モデルERNIE 5.5 Flash Previewの重みを公開しました。Apache 2.0ライセンスで商用利用・改変が可能です。MoE採用で総2800億パラメータのうち140億のみ使用し、重みの多くを4ビット精度に圧縮。コンテキストは100万トークン超で、Terminal-Bench 4.0で46.5%を記録したと発表しました。",
-      "url": "https://tech.yahoo.com/ai/gemini/articles/chinas-google-just-released-fast-223809479.html"
-    },
-    {
-      "tag": "model",
-      "date": "2026.11.25",
-      "title": "NVIDIA、画像生成MoE「Nemotron-Labs-Image-30B-A3B」の重みを公開",
-      "summary": "NVIDIAが自己回帰型画像生成モデルNemotron-Labs-Image-30B-A3BのオープンウェイトをHugging Faceで公開。総30B・アクティブ3BのMoEで、GPT Image 2を上回るベンチマーク結果も報告されています。",
-      "url": "https://wccftech.com/nvidia-quietly-releases-open-weights-for-nemotron-labs-image-30b-a3b/"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.11.25",
-      "title": "ATOK PassportにローカルLLM搭載の新変換エンジン、2027年2月提供開始",
-      "summary": "ジャストシステムは11月25日、「ATOK Passport」にローカルLLMを取り入れた新変換エンジン「ATOKインテグレーションエンジン」を搭載し、2027年2月1日より提供開始すると発表。文書から辞書を自動作成する機能も搭載。",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2159997.html"
     }
   ]
 }
