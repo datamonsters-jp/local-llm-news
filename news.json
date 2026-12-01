@@ -1,11 +1,9 @@
 {
-  "updated": "2026.12.01",
+  "updated": "2026.12.02",
   "ticker": [
-    "⚡ Sber、GigaChat 4をMITで公開",
-    "🟢 中国AIモデル、最大9か月遅れの懸念も",
-    "🔥 Ollama v0.40.19、履歴処理を高速化",
-    "💾 435KBモデルがフロッピー1枚でMS-DOS動作",
-    "🖥️ Baidu、ERNIE 5.5 Flash重みを公開"
+    "⚡ AWS「Ergo」発表、Trainium3SRで高速化",
+    "🟢 Ai2「DR Tulu 2」公開、9/10で新SOTA",
+    "🖥️ RTX Spark PC向けLinuxサポート開始"
   ],
   "ranking_general": [
     {
@@ -533,13 +531,55 @@
     }
   ],
   "featured": {
-    "tag": "research",
-    "date": "2026.12.01",
-    "title": "分析: オープンウェイト推論モデルの能力、固定パープレキシティで52%の速度で向上",
-    "summary": "19のオープンウェイト推論モデルを対象とした新しい分析によると、ベースモデルのパープレキシティを固定した条件下で、Epoch Capabilities Indexのスコアはオープンウェイトのフロンティアと同じ速度の52%（95%信頼区間: 35〜75）で向上していると推定されたと発表がありました。オープンウェイトモデルの能力向上のペースを定量的に評価する分析として注目されます。",
-    "url": "https://letsdatascience.com/news/open-weight-models-improve-52-as-fast-at-fixed-perplexity-13f057ad"
+    "tag": "model",
+    "date": "2026.12.02",
+    "title": "AWSがオープンウェイトモデル「Ergo」発表、Trainium3SRで高速化",
+    "summary": "Amazonはre:Inventで、クラウドや他の計算環境で実行できるオープンウェイトモデル「Ergo」を発表した。新チップTrainium3SRにより高速動作を実現するという。米国では中国製モデルの使用にライセンス義務化や開示を求める規制が検討されており、DeSantis上級副社長は規制や供給網の不確実性を背景に米国製オープンウェイトモデルへの需要が高いと説明した。",
+    "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
   },
   "articles": [
+    {
+      "tag": "model",
+      "date": "2026.12.02",
+      "title": "Ai2がオープンな深層リサーチエージェント「DR Tulu 2」を公開",
+      "summary": "Ai2が蒸留なしの4Bモデル「DR-Tulu2-4B」を公開。10ベンチマーク中9つでオープンDRエージェントの新SOTA。検索環境を自動構築するDR-Anythingも公開し、Web検索APIなしで訓練可能に。",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.01",
+      "title": "Nvidia「Nemotron 4 Super」発表: エージェントで最大5倍スループット",
+      "summary": "Nvidiaがエンタープライズエージェント向けのオープンモデル「Nemotron 4 Super」を発表。最大5倍のスループットを提供するとされています。",
+      "url": "https://www.cryptopolitan.com/ja/nvidia-nemotron-4-super-5x-throughput-agents/"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.01",
+      "title": "IBMがGranite Docling V2公開: 文書変換向け小型VLMをApache 2.0で",
+      "summary": "IBMのDoclingチームが文書変換用小型VLM「Granite Docling V2」2Bと500Mを公開。10ベンチマークで精度と速度のフロンティアを達成し、DocLang形式からMarkdownやHTML、JSONへ変換可能。",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    },
+    {
+      "tag": "hw",
+      "date": "2026.12.01",
+      "title": "NVIDIA RTX Spark搭載PCでUbuntu/Omarchyの実験的Linuxサポート開始",
+      "summary": "NVIDIAがRTX Spark搭載PC向けにUbuntuとOmarchyの実験的Linuxサポートを発表。デュアルブートが可能で、OllamaやComfyUI、llama.cppなどの利用が案内された。Omarchyは現時点でASUSとDell製のみ対応。",
+      "url": "https://tech.yahoo.com/computing/articles/now-run-linux-nvidia-rtx-140041905.html"
+    },
+    {
+      "tag": "research",
+      "date": "2026.12.01",
+      "title": "分析: オープンウェイト推論モデルの能力、固定パープレキシティで52%の速度で向上",
+      "summary": "19のオープンウェイト推論モデルを対象とした新しい分析によると、ベースモデルのパープレキシティを固定した条件下で、Epoch Capabilities Indexのスコアはオープンウェイトのフロンティアと同じ速度の52%（95%信頼区間: 35〜75）で向上していると推定されたと発表がありました。オープンウェイトモデルの能力向上のペースを定量的に評価する分析として注目されます。",
+      "url": "https://letsdatascience.com/news/open-weight-models-improve-52-as-fast-at-fixed-perplexity-13f057ad"
+    },
+    {
+      "tag": "hw",
+      "date": "2026.11.30",
+      "title": "パソコン工房、GeForce RTXを2枚搭載したローカルLLM向けワークステーション発売",
+      "summary": "ユニットコムは「SOLUTION∞ Workstation」でGeForce RTXを2枚搭載したワークステーションを発売。ローカルLLM実行や生成AI開発に対応し、価格は599,800円から。最大32GBのVRAM構成も用意する。",
+      "url": "https://news.mynavi.jp/article/20261201-5456318/"
+    },
     {
       "tag": "model",
       "date": "2026.11.30",
@@ -567,48 +607,6 @@
       "title": "Inkling 2 Mini登場: ローカル向け20GB AIモデル",
       "summary": "ローカルで動かす20GBのAIモデル「Inkling 2 Mini」が登場。また、別のPiアダプターを使ったコーディングテストの設定では、共同で解くタスクにおいて生成トークン数が37〜47%削減されたと報告されています。",
       "url": "https://bitcoinfoundation.org/news/ai/what-is-inkling-2-mini-a-20gb-ai-model-built-for-local-use/"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.11.28",
-      "title": "中国のAIモデル、最大9か月遅れの懸念 輸出規制強化で開発遅延",
-      "summary": "アジアのデータセンターが中国企業への計算能力貸し出しの抜け穴が閉じられ、中国のAIモデルが西側勢に最大9か月遅れる可能性が報じられた。9月にMozillaはオープンウェイトモデルが3〜6か月遅れていると推計。Zhipu AIはアクセラレータへのアクセス減少でリリース延期とされ、DeepSeekはHuaweiのAscendチップ採用とCANNへの移植を進めている。",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/beijings-ai-ambitions-are-under-threat-as-models-may-fall-behind-by-up-to-nine-months-versus-competitors-chinese-ai-labs-are-under-heavy-fire-from-export-controls-maturing-chip-stacks-and-a-distillation-crackdown"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.11.27",
-      "title": "Ollama v0.40.19リリース: 推論履歴処理の高速化とMLX改善",
-      "summary": "Ollama v0.40.19が公開。inkling2で短い履歴の高速化、ドラフト提案、会話スナップショットに対応。mlxrunnerでEngram履歴バッファをコンパクト化し、llama-serverを更新した。",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0"
-    },
-    {
-      "tag": "model",
-      "date": "2026.11.26",
-      "title": "435KBのAIモデル「Tiny 2.1」がフロッピー1枚に収まりMS-DOSで動作",
-      "summary": "開発者WollyMonjacが、1.44MBフロッピーに収まる質問応答モデル「Tiny 2.1」を公開。36.7万パラメータ、8ビット量子化で、MS-DOS上の486DXやPentiumで動作し、テスト精度は約61%。",
-      "url": "https://tech.yahoo.com/ai/deals/articles/developer-fits-entire-ai-model-172418719.html"
-    },
-    {
-      "tag": "research",
-      "date": "2026.11.26",
-      "title": "Hugging FaceのGGUFモデルにWindowsトロイ、悪意あるテンプレも発見",
-      "summary": "MalsparkがHugging Faceの公開モデル約327万リポジトリをスキャンし、悪意あるGGUFモデル5件を発見。2件にトロイ「ollie」が埋め込まれ、チャットテンプレートがPowerShellで実行させる仕組み。2428ダウンロード、依然公開中。",
-      "url": "https://tproger.ru/news/v-gguf-modelyah-na-hugging-face-nawli-windows-troyan-i-otravlennye"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.11.26",
-      "title": "Fortune: 企業が「十分に良い」オープンウェイトAIを採用、地政学も影響",
-      "summary": "Fortuneによると、オープンウェイトとクローズドの性能差が縮む中、企業がコスト削減と制御性を求めてオープンウェイトモデルを採用。Vercelでは8月にトークンの56%がオープンウェイトへ。地政学も論点に。",
-      "url": "https://finance.yahoo.com/technology/ai/articles/why-businesses-embracing-good-enough-080000407.html"
-    },
-    {
-      "tag": "model",
-      "date": "2026.11.26",
-      "title": "Qwen3.8-27Bを三値量子化した「Ternary Bonsai 2.5 27B」公開",
-      "summary": "PrismMLが11月24日、Qwen3.8-27Bを三値量子化した「Ternary Bonsai 2.5 27B」を公開。サイズは約54GBから最小約6GBに圧縮され、汎用性能は約97%を維持。内蔵GPUでも動作報告がある。",
-      "url": "https://note.com/gyokuto15/n/nf474a6a42cc7?hl=en"
     }
   ]
 }
