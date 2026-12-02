@@ -1,9 +1,10 @@
 {
-  "updated": "2026.12.02",
+  "updated": "2026.12.03",
   "ticker": [
-    "⚡ AWS「Ergo」発表、Trainium3SRで高速化",
-    "🟢 Ai2「DR Tulu 2」公開、9/10で新SOTA",
-    "🖥️ RTX Spark PC向けLinuxサポート開始"
+    "🟢 MolmoWeb 2公開、4B〜27Bの重みをリリース",
+    "🔥 AWSのErgo、総1.1兆・アクティブ550億",
+    "⚡ Nemotron 4発表、Superは2027年初頭公開",
+    "🖥️ DR Tulu 2公開、4Bで新SOTA達成"
   ],
   "ranking_general": [
     {
@@ -533,17 +534,59 @@
   "featured": {
     "tag": "model",
     "date": "2026.12.02",
-    "title": "AWSがオープンウェイトモデル「Ergo」発表、Trainium3SRで高速化",
-    "summary": "Amazonはre:Inventで、クラウドや他の計算環境で実行できるオープンウェイトモデル「Ergo」を発表した。新チップTrainium3SRにより高速動作を実現するという。米国では中国製モデルの使用にライセンス義務化や開示を求める規制が検討されており、DeSantis上級副社長は規制や供給網の不確実性を背景に米国製オープンウェイトモデルへの需要が高いと説明した。",
-    "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+    "title": "AWSがオープンウェイトモデル「Amazon Ergo」発表、総パラメータ1.1兆・アクティブ550億",
+    "summary": "Amazon Web Servicesがre:InventでオープンウェイトAIモデル「Amazon Ergo」を発表した。総パラメータ1.1兆、トークンごとに550億を使用する。エンタープライズ向けエージェントやソフトウェア開発向けで、重みも公開され自前のシステムで無料ホストできる。Artificial Analysisではオープンウェイトモデルの知能で2位とされる。",
+    "url": "https://mashable.com/tech/amazon-announces-open-weight-ai-model-amazon-ergo"
   },
   "articles": [
+    {
+      "tag": "model",
+      "date": "2026.12.03",
+      "title": "Ai2が視覚Webエージェント「MolmoWeb 2」公開: 4B〜27Bの重みをリリース",
+      "summary": "Ai2が長時間のブラウジングタスクに対応する視覚Webエージェント「MolmoWeb 2」を発表。4Bから27Bまで3サイズの重みと学習データを公開し、強化学習と安全性トレーニングによる性能向上を報告した。",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+    },
+    {
+      "tag": "research",
+      "date": "2026.12.03",
+      "title": "EVA-Bench多言語版公開: 9言語213シナリオで音声エージェント評価",
+      "summary": "ServiceNow-AIが音声エージェントベンチマークEVA-Benchの多言語拡張「EVA-Multilingual」を公開。英語と8言語の計9言語で全213シナリオを評価し、発音混同や敬語など言語固有の課題も測定可能に。",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.02",
+      "title": "NVIDIA、Nemotron 4発表: Superは2027年初頭に公開",
+      "summary": "NVIDIAが12月1日、Nemotron 4オープンモデルを発表。Superは2027年初頭、UltraとLightningは時期未定。8BのNemotron 3.5 Decisionは12月中旬公開予定。",
+      "url": "https://www.msn.com/en-us/technology/tech-companies/nvidia-unveils-nemotron-4-open-models-super-due-early-2027-ai-decision-model-due-december/ar-AA2iHxCh"
+    },
     {
       "tag": "model",
       "date": "2026.12.02",
       "title": "Ai2がオープンな深層リサーチエージェント「DR Tulu 2」を公開",
       "summary": "Ai2が蒸留なしの4Bモデル「DR-Tulu2-4B」を公開。10ベンチマーク中9つでオープンDRエージェントの新SOTA。検索環境を自動構築するDR-Anythingも公開し、Web検索APIなしで訓練可能に。",
       "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.02",
+      "title": "AWSがオープンウェイトモデル「Ergo」発表、Trainium3SRで高速化",
+      "summary": "Amazonはre:Inventで、クラウドや他の計算環境で実行できるオープンウェイトモデル「Ergo」を発表した。新チップTrainium3SRにより高速動作を実現するという。米国では中国製モデルの使用にライセンス義務化や開示を求める規制が検討されており、DeSantis上級副社長は規制や供給網の不確実性を背景に米国製オープンウェイトモデルへの需要が高いと説明した。",
+      "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+    },
+    {
+      "tag": "research",
+      "date": "2026.12.01",
+      "title": "ローカル優先・クラウドフォールバックのハイブリッドAI実測: コスト削減は正答判定が鍵",
+      "summary": "kingy.aiがQwen3-8Bを先に実行し失敗のみGPT-6.2 Solへ送る20タスクの実験を実施。形式チェックでは8誤答中1件しか検出できず13/20、正解特定時は20/20でクラウド費用59%削減。全クラウド実行は0.0083米ドル。",
+      "url": "https://kingy.ai/blog/local-first-cloud-fallback/"
+    },
+    {
+      "tag": "trend",
+      "date": "2026.12.01",
+      "title": "Hugging Face、オープンソースAI現状分析: Qwen3.8-27Bが史上最速人気",
+      "summary": "Hugging Faceが2026年秋のオープンソースAI動向を公開。Qwen3.8-27Bは初月で1万3000超のいいねを獲得し史上最速。人気モデルの多くは中国勢で、オープンモデルは独自モデルに数ヶ月差、コストは約1割に迫る。",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
     },
     {
       "tag": "model",
@@ -565,48 +608,6 @@
       "title": "NVIDIA RTX Spark搭載PCでUbuntu/Omarchyの実験的Linuxサポート開始",
       "summary": "NVIDIAがRTX Spark搭載PC向けにUbuntuとOmarchyの実験的Linuxサポートを発表。デュアルブートが可能で、OllamaやComfyUI、llama.cppなどの利用が案内された。Omarchyは現時点でASUSとDell製のみ対応。",
       "url": "https://tech.yahoo.com/computing/articles/now-run-linux-nvidia-rtx-140041905.html"
-    },
-    {
-      "tag": "research",
-      "date": "2026.12.01",
-      "title": "分析: オープンウェイト推論モデルの能力、固定パープレキシティで52%の速度で向上",
-      "summary": "19のオープンウェイト推論モデルを対象とした新しい分析によると、ベースモデルのパープレキシティを固定した条件下で、Epoch Capabilities Indexのスコアはオープンウェイトのフロンティアと同じ速度の52%（95%信頼区間: 35〜75）で向上していると推定されたと発表がありました。オープンウェイトモデルの能力向上のペースを定量的に評価する分析として注目されます。",
-      "url": "https://letsdatascience.com/news/open-weight-models-improve-52-as-fast-at-fixed-perplexity-13f057ad"
-    },
-    {
-      "tag": "hw",
-      "date": "2026.11.30",
-      "title": "パソコン工房、GeForce RTXを2枚搭載したローカルLLM向けワークステーション発売",
-      "summary": "ユニットコムは「SOLUTION∞ Workstation」でGeForce RTXを2枚搭載したワークステーションを発売。ローカルLLM実行や生成AI開発に対応し、価格は599,800円から。最大32GBのVRAM構成も用意する。",
-      "url": "https://news.mynavi.jp/article/20261201-5456318/"
-    },
-    {
-      "tag": "model",
-      "date": "2026.11.30",
-      "title": "Mistral AI、マルチモーダル埋め込みモデル「Clipstral」をApache 2.0で公開",
-      "summary": "Mistral AIが画像・動画・多言語テキストを単一の共有空間に埋め込む12億パラメータのオープンウェイトモデル「Clipstral」を発表。Apache 2.0で公開され、オンプレミス実行も可能。ゼロショット分類やマルチモーダル検索で高い性能を示すという。",
-      "url": "https://cryptobriefing.com/mistral-clipstral-multimodal-embedding-model/"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.11.30",
-      "title": "24KBのアセンブリ製LLMシステム「llm.asm」、Qwen3-0.6Bでllama.cpp超え",
-      "summary": "Alexey Fateev氏がアセンブラ製24KBシステム「llm.asm」を公開。Qwen3-0.6B（Q8_0）をAMD EPYC 7642で動かし、仮想4CPUで78.89トークン/秒、llama.cpp比約54%高速と報告。",
-      "url": "https://fomoera.com/qwen3-sistema-24-kb-llm-asm/"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.11.30",
-      "title": "Reflection AI、Beam向け安全ベンチマークとガード2種を公開しNISTに標準策定を提案",
-      "summary": "Reflection AIがBeamモデル向けの安全ベンチマークと保護機能2種を公開。サイバー悪用を検知するIris Cyber Probeは35万パラメータで有害セッションの93.1%を検知。",
-      "url": "https://siliconangle.com/2026/11/30/reflection-ai-releases-beam-safety-benchmark-and-safeguards-pitches-nist-on-open-weight-standards/"
-    },
-    {
-      "tag": "model",
-      "date": "2026.11.28",
-      "title": "Inkling 2 Mini登場: ローカル向け20GB AIモデル",
-      "summary": "ローカルで動かす20GBのAIモデル「Inkling 2 Mini」が登場。また、別のPiアダプターを使ったコーディングテストの設定では、共同で解くタスクにおいて生成トークン数が37〜47%削減されたと報告されています。",
-      "url": "https://bitcoinfoundation.org/news/ai/what-is-inkling-2-mini-a-20gb-ai-model-built-for-local-use/"
     }
   ]
 }
