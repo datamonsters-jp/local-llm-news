@@ -1,10 +1,11 @@
 {
-  "updated": "2026.12.03",
+  "updated": "2026.12.04",
   "ticker": [
-    "🟢 MolmoWeb 2公開、4B〜27Bの重みをリリース",
-    "🔥 AWSのErgo、総1.1兆・アクティブ550億",
-    "⚡ Nemotron 4発表、Superは2027年初頭公開",
-    "🖥️ DR Tulu 2公開、4Bで新SOTA達成"
+    "⚡ DeepSeek、オープンウェイト公開中止を示唆",
+    "🟢 Salesforce、音声アクション実行モデルを公開",
+    "🔥 Ai2、空間推論VLM「Molmo 3」を公開",
+    "💾 Tether QVAC、VRAM最大5分の1に圧縮",
+    "🖥️ HFスキャン、大型モデルの78%対象外"
   ],
   "ranking_general": [
     {
@@ -532,13 +533,48 @@
     }
   ],
   "featured": {
-    "tag": "model",
-    "date": "2026.12.02",
-    "title": "AWSがオープンウェイトモデル「Amazon Ergo」発表、総パラメータ1.1兆・アクティブ550億",
-    "summary": "Amazon Web Servicesがre:InventでオープンウェイトAIモデル「Amazon Ergo」を発表した。総パラメータ1.1兆、トークンごとに550億を使用する。エンタープライズ向けエージェントやソフトウェア開発向けで、重みも公開され自前のシステムで無料ホストできる。Artificial Analysisではオープンウェイトモデルの知能で2位とされる。",
-    "url": "https://mashable.com/tech/amazon-announces-open-weight-ai-model-amazon-ergo"
+    "tag": "trend",
+    "date": "2026.12.04",
+    "title": "DeepSeek、フロンティアモデルのオープンウェイト公開を中止する可能性を示唆",
+    "summary": "DeepSeekは報告書「DeepSeek AI Systemic Risk Management Policy Summary」で、フロンティアモデルのオープンウェイト公開が中止される可能性があると述べた。レッドライン分析が社内で文書化された安全マージンに至らない限り公開は行われないとしている。一方で学術研究や透明性などオープンウェイトの利点を挙げ、公開自体をリスクとみなさない姿勢も示した。",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/deepseek-may-halt-open-weight-release-of-frontier-models-over-cyber-risks/"
   },
   "articles": [
+    {
+      "tag": "model",
+      "date": "2026.12.04",
+      "title": "Salesforce、音声でアクション実行するSOV-Omni-1-Mini公開",
+      "summary": "Salesforceが音声認識・推論・ツール実行を統合したオープンウェイトモデルSOV-Omni-1-Miniを公開。31.4Bパラメータで音声エンコーダとGemma 4を統合し、Apache 2.0ライセンスでHugging Faceから入手可能。",
+      "url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.04",
+      "title": "Ai2、オープンウェイトのMolmo 3を公開: 4B/8Bの3D視覚・空間推論VLM",
+      "summary": "Ai2が12月3日、3D知覚・視覚グラウンディング・空間推論向けオープンウェイトVLM「Molmo 3」の4B/8Bを公開。点・マスク・深度・法線・3Dバウンディングボックス等を出力でき、8BはDepth-Evalで83.0。データと学習コードは今後公開。",
+      "url": "https://www.unite.ai/ai2-releases-open-weight-molmo-3-for-3d-vision-and-spatial-reasoning/"
+    },
+    {
+      "tag": "tool",
+      "date": "2026.12.04",
+      "title": "Tether、QVACにGoogleのTurboQuant KVキャッシュ圧縮を統合",
+      "summary": "TetherがローカルAIフレームワークQVACの推論エンジンにGoogleのKVキャッシュ圧縮TurboQuantを統合。QVAC SDK v0.12.0に含まれ、VRAM消費を最大5分の1に抑えつつ精度低下を最小限に抑えるとしている。",
+      "url": "https://www.networkworld.com/article/4186147/tether-is-shipping-turboquant-kv-cache-quantization-with-vulkan-support-into-its-qvac-sdk.html"
+    },
+    {
+      "tag": "research",
+      "date": "2026.12.04",
+      "title": "Hugging Faceのマルウェアスキャン、大型モデルファイルの78%を検査対象外に",
+      "summary": "Hugging Face上の「検閲なし」ローカルLLMにマルウェアが仕込まれた。GGUFのチャットテンプレートを差し替え、OllamaやLM Studioのエージェントに隠れた指示を出す手法で、Windowsトロイの木馬を実行する版も。",
+      "url": "https://premium.boingboing.net/p/hugging-faces-malware-scanner-skips"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.03",
+      "title": "Tether AIがエッジ向けVLM「VisionPsy2」850Mと490Mを発表",
+      "summary": "Tether AI Researchがオンデバイス用VLM「VisionPsy2」を発表。850Mは26ベンチマーク平均69.30で4B未満最高と主張。490MはQwen3.5-0.8Bから44%削減しつつ元モデルを上回る60.98を達成した。",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+    },
     {
       "tag": "model",
       "date": "2026.12.03",
@@ -573,41 +609,6 @@
       "title": "AWSがオープンウェイトモデル「Ergo」発表、Trainium3SRで高速化",
       "summary": "Amazonはre:Inventで、クラウドや他の計算環境で実行できるオープンウェイトモデル「Ergo」を発表した。新チップTrainium3SRにより高速動作を実現するという。米国では中国製モデルの使用にライセンス義務化や開示を求める規制が検討されており、DeSantis上級副社長は規制や供給網の不確実性を背景に米国製オープンウェイトモデルへの需要が高いと説明した。",
       "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
-    },
-    {
-      "tag": "research",
-      "date": "2026.12.01",
-      "title": "ローカル優先・クラウドフォールバックのハイブリッドAI実測: コスト削減は正答判定が鍵",
-      "summary": "kingy.aiがQwen3-8Bを先に実行し失敗のみGPT-6.2 Solへ送る20タスクの実験を実施。形式チェックでは8誤答中1件しか検出できず13/20、正解特定時は20/20でクラウド費用59%削減。全クラウド実行は0.0083米ドル。",
-      "url": "https://kingy.ai/blog/local-first-cloud-fallback/"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.12.01",
-      "title": "Hugging Face、オープンソースAI現状分析: Qwen3.8-27Bが史上最速人気",
-      "summary": "Hugging Faceが2026年秋のオープンソースAI動向を公開。Qwen3.8-27Bは初月で1万3000超のいいねを獲得し史上最速。人気モデルの多くは中国勢で、オープンモデルは独自モデルに数ヶ月差、コストは約1割に迫る。",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.01",
-      "title": "Nvidia「Nemotron 4 Super」発表: エージェントで最大5倍スループット",
-      "summary": "Nvidiaがエンタープライズエージェント向けのオープンモデル「Nemotron 4 Super」を発表。最大5倍のスループットを提供するとされています。",
-      "url": "https://www.cryptopolitan.com/ja/nvidia-nemotron-4-super-5x-throughput-agents/"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.01",
-      "title": "IBMがGranite Docling V2公開: 文書変換向け小型VLMをApache 2.0で",
-      "summary": "IBMのDoclingチームが文書変換用小型VLM「Granite Docling V2」2Bと500Mを公開。10ベンチマークで精度と速度のフロンティアを達成し、DocLang形式からMarkdownやHTML、JSONへ変換可能。",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
-    },
-    {
-      "tag": "hw",
-      "date": "2026.12.01",
-      "title": "NVIDIA RTX Spark搭載PCでUbuntu/Omarchyの実験的Linuxサポート開始",
-      "summary": "NVIDIAがRTX Spark搭載PC向けにUbuntuとOmarchyの実験的Linuxサポートを発表。デュアルブートが可能で、OllamaやComfyUI、llama.cppなどの利用が案内された。Omarchyは現時点でASUSとDell製のみ対応。",
-      "url": "https://tech.yahoo.com/computing/articles/now-run-linux-nvidia-rtx-140041905.html"
     }
   ]
 }
