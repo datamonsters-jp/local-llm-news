@@ -1,11 +1,11 @@
 {
-  "updated": "2026.12.04",
+  "updated": "2026.12.05",
   "ticker": [
-    "⚡ DeepSeek、オープンウェイト公開中止を示唆",
-    "🟢 Salesforce、音声アクション実行モデルを公開",
-    "🔥 Ai2、空間推論VLM「Molmo 3」を公開",
-    "💾 Tether QVAC、VRAM最大5分の1に圧縮",
-    "🖥️ HFスキャン、大型モデルの78%対象外"
+    "🟢 Qwen4-35B-A3B公開: 1Mコンテキスト",
+    "🔥 Alibaba、小型高速Qwen4-35B-A3B発表",
+    "🤖 Multiverse、コンパクトVLA「Ash」公開",
+    "⚠️ MiniMax M4発表も重み未公開と指摘",
+    "🖥️ AMDのローカルAIアプリLemonade初速レビュー"
   ],
   "ranking_general": [
     {
@@ -533,13 +533,41 @@
     }
   ],
   "featured": {
-    "tag": "trend",
+    "tag": "model",
     "date": "2026.12.04",
-    "title": "DeepSeek、フロンティアモデルのオープンウェイト公開を中止する可能性を示唆",
-    "summary": "DeepSeekは報告書「DeepSeek AI Systemic Risk Management Policy Summary」で、フロンティアモデルのオープンウェイト公開が中止される可能性があると述べた。レッドライン分析が社内で文書化された安全マージンに至らない限り公開は行われないとしている。一方で学術研究や透明性などオープンウェイトの利点を挙げ、公開自体をリスクとみなさない姿勢も示した。",
-    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/deepseek-may-halt-open-weight-release-of-frontier-models-over-cyber-risks/"
+    "title": "Qwen4-35B-A3B公開: マルチモーダルMoE、1MコンテキストでApache-2.0",
+    "summary": "Alibaba Qwen TeamのQwen4-35B-A3BがHugging Faceで公開された。総約56B（メイン約35B、アクティブ約3.8B、PLE約20.5B）のマルチモーダルMoEで、テキスト・画像・動画入力と1Mトークンコンテキストに対応。Apache-2.0で、transformers、llama.cpp、vLLM、SGLang、MLXなどがDay-0サポート。",
+    "url": "https://huggingface.co/blog/qwen4"
   },
   "articles": [
+    {
+      "tag": "model",
+      "date": "2026.12.05",
+      "title": "Alibaba、Apache 2.0の小型高速モデル「Qwen4-35B-A3B」発表",
+      "summary": "VentureBeatによると、Alibabaが小型で高速かつ低コストのApache 2.0オープンウェイトモデル「Qwen4-35B-A3B」を発表し、従来のdense小型モデルから経済性が大きく向上したと報じられました。",
+      "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.05",
+      "title": "Multiverse Computing、エッジ向けコンパクトVLA「Ash」を公開",
+      "summary": "Multiverse ComputingがCompactifAI技術をπ0.5に適用したコンパクトVLA「Ash」を公開。Ash-DroidとAsh-Liberoの2種類で、元モデルより約60%小さく、ベンチマークは高く、推論時間は40〜50%短縮…",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.04",
+      "title": "MiniMax M4発表: NVIDIA以外のチップ向け最適化をうたう新モデル",
+      "summary": "MiniMaxが新モデルM4を発表。NVIDIA以外のチップ向けに最適化されたと説明されている。ただしオープンウェイトとして宣伝されている一方、記事の時点ではモデルの重みと正式なライセンスファイルが公開されていない状況が指摘されている。",
+      "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"
+    },
+    {
+      "tag": "tool",
+      "date": "2026.12.04",
+      "title": "AMDのローカルAIアプリ「Lemonade」初速レビュー: 設定項目は少なくNVIDIA非対応",
+      "summary": "InfoWorldがAMD製ローカルAI実行アプリLemonadeを紹介。GUI・CLI・サーバーとして動作し、OpenAIやOllama互換API、GGUF/ONNXに対応。設定項目が少なくNVIDIA GPU非対応など制約が多いと評価。",
+      "url": "https://www.infoworld.com/article/4169474/first-look-lemonade-serves-up-local-ai-with-limitations.html"
+    },
     {
       "tag": "model",
       "date": "2026.12.04",
@@ -569,46 +597,18 @@
       "url": "https://premium.boingboing.net/p/hugging-faces-malware-scanner-skips"
     },
     {
+      "tag": "trend",
+      "date": "2026.12.04",
+      "title": "DeepSeek、フロンティアモデルのオープンウェイト公開を中止する可能性を示唆",
+      "summary": "DeepSeekは報告書「DeepSeek AI Systemic Risk Management Policy Summary」で、フロンティアモデルのオープンウェイト公開が中止される可能性があると述べた。レッドライン分析が社内で文書化された安全マージンに至らない限り公開は行われないとしている。一方で学術研究や透明性などオープンウェイトの利点を挙げ、公開自体をリスクとみなさない姿勢も示した。",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/deepseek-may-halt-open-weight-release-of-frontier-models-over-cyber-risks/"
+    },
+    {
       "tag": "model",
       "date": "2026.12.03",
       "title": "Tether AIがエッジ向けVLM「VisionPsy2」850Mと490Mを発表",
       "summary": "Tether AI Researchがオンデバイス用VLM「VisionPsy2」を発表。850Mは26ベンチマーク平均69.30で4B未満最高と主張。490MはQwen3.5-0.8Bから44%削減しつつ元モデルを上回る60.98を達成した。",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.03",
-      "title": "Ai2が視覚Webエージェント「MolmoWeb 2」公開: 4B〜27Bの重みをリリース",
-      "summary": "Ai2が長時間のブラウジングタスクに対応する視覚Webエージェント「MolmoWeb 2」を発表。4Bから27Bまで3サイズの重みと学習データを公開し、強化学習と安全性トレーニングによる性能向上を報告した。",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2"
-    },
-    {
-      "tag": "research",
-      "date": "2026.12.03",
-      "title": "EVA-Bench多言語版公開: 9言語213シナリオで音声エージェント評価",
-      "summary": "ServiceNow-AIが音声エージェントベンチマークEVA-Benchの多言語拡張「EVA-Multilingual」を公開。英語と8言語の計9言語で全213シナリオを評価し、発音混同や敬語など言語固有の課題も測定可能に。",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.02",
-      "title": "NVIDIA、Nemotron 4発表: Superは2027年初頭に公開",
-      "summary": "NVIDIAが12月1日、Nemotron 4オープンモデルを発表。Superは2027年初頭、UltraとLightningは時期未定。8BのNemotron 3.5 Decisionは12月中旬公開予定。",
-      "url": "https://www.msn.com/en-us/technology/tech-companies/nvidia-unveils-nemotron-4-open-models-super-due-early-2027-ai-decision-model-due-december/ar-AA2iHxCh"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.02",
-      "title": "Ai2がオープンな深層リサーチエージェント「DR Tulu 2」を公開",
-      "summary": "Ai2が蒸留なしの4Bモデル「DR-Tulu2-4B」を公開。10ベンチマーク中9つでオープンDRエージェントの新SOTA。検索環境を自動構築するDR-Anythingも公開し、Web検索APIなしで訓練可能に。",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.02",
-      "title": "AWSがオープンウェイトモデル「Ergo」発表、Trainium3SRで高速化",
-      "summary": "Amazonはre:Inventで、クラウドや他の計算環境で実行できるオープンウェイトモデル「Ergo」を発表した。新チップTrainium3SRにより高速動作を実現するという。米国では中国製モデルの使用にライセンス義務化や開示を求める規制が検討されており、DeSantis上級副社長は規制や供給網の不確実性を背景に米国製オープンウェイトモデルへの需要が高いと説明した。",
-      "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
     }
   ]
 }
