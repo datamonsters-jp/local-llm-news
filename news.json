@@ -1,11 +1,11 @@
 {
-  "updated": "2026.12.05",
+  "updated": "2026.12.06",
   "ticker": [
-    "🟢 Qwen4-35B-A3B公開: 1Mコンテキスト",
-    "🔥 Alibaba、小型高速Qwen4-35B-A3B発表",
-    "🤖 Multiverse、コンパクトVLA「Ash」公開",
-    "⚠️ MiniMax M4発表も重み未公開と指摘",
-    "🖥️ AMDのローカルAIアプリLemonade初速レビュー"
+    "⚡ Amazon、1.1兆パラMoE「Ergo」を公開",
+    "🟢 Salesforce SOV-Omni-1-Mini公開",
+    "🔥 Qwen4-35B-A3B重みにRISC-V実装",
+    "💾 vLLM v0.35.0rc1でSM90復旧",
+    "🖥️ V-Color 128GB DDR5で1TB構成"
   ],
   "ranking_general": [
     {
@@ -533,13 +533,34 @@
     }
   ],
   "featured": {
-    "tag": "model",
-    "date": "2026.12.04",
-    "title": "Qwen4-35B-A3B公開: マルチモーダルMoE、1MコンテキストでApache-2.0",
-    "summary": "Alibaba Qwen TeamのQwen4-35B-A3BがHugging Faceで公開された。総約56B（メイン約35B、アクティブ約3.8B、PLE約20.5B）のマルチモーダルMoEで、テキスト・画像・動画入力と1Mトークンコンテキストに対応。Apache-2.0で、transformers、llama.cpp、vLLM、SGLang、MLXなどがDay-0サポート。",
-    "url": "https://huggingface.co/blog/qwen4"
+    "tag": "trend",
+    "date": "2026.12.05",
+    "title": "Amazon「Ergo」とSalesforceのオープンウェイトモデルが公開、トークン販売の経済性に挑戦",
+    "summary": "AWS re:InventでAmazonがオープンウェイトMoE推論モデル「Ergo」（総パラメータ1.1兆、100万トークンコンテキスト）を公開。ソフトウェア工学とエージェントAI向けで、Hugging Faceから無償取得可能。2日後にはSalesforceもApache 2.0の音声・推論モデル「SOV-Omni-1-Mini」を公開。",
+    "url": "https://finance.yahoo.com/technology/ai/articles/open-weight-models-amazon-salesforce-202445328.html"
   },
   "articles": [
+    {
+      "tag": "research",
+      "date": "2026.12.05",
+      "title": "Qwen4-35B-A3Bの重みにRISC-Vコンピュータを実装したポートが公開",
+      "summary": "独立系研究者が公開した「qwen4-computer」は、Apache-2.0のオープンモデルQwen4-35B-A3Bの重みにRISC-Vコンピュータを組み込むQwenputerの移植版。",
+      "url": "https://www.orcarouter.ai/blog/qwen4-35b-a3b-risc-v-computer-in-weights"
+    },
+    {
+      "tag": "tool",
+      "date": "2026.12.05",
+      "title": "vLLM v0.35.0rc1リリース: flashinfer更新でSM90復旧",
+      "summary": "vLLMプロジェクトがv0.35.0rc1を公開。依存関係としてflashinfer-pythonを0.7.6.post1に引き上げ、SM90 AO関連の復旧を図る変更が含まれる。",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1"
+    },
+    {
+      "tag": "hw",
+      "date": "2026.12.05",
+      "title": "V-Colorの128GB DDR5 RDIMM、8000 MT/s・1TB構成",
+      "summary": "V-ColorがDDR5 OC RDIMM GBSに128GBモジュールを追加。GIGABYTE WRX90 AI TOPでOC時に8000 MT/s、Threadripper PROの8スロットで最大1TB構成が可能。",
+      "url": "https://wccftech.com/v-color-launches-128gb-ddr5-oc-rdimm-modules-with-up-to-8000-mt-s/"
+    },
     {
       "tag": "model",
       "date": "2026.12.05",
@@ -588,27 +609,6 @@
       "title": "Tether、QVACにGoogleのTurboQuant KVキャッシュ圧縮を統合",
       "summary": "TetherがローカルAIフレームワークQVACの推論エンジンにGoogleのKVキャッシュ圧縮TurboQuantを統合。QVAC SDK v0.12.0に含まれ、VRAM消費を最大5分の1に抑えつつ精度低下を最小限に抑えるとしている。",
       "url": "https://www.networkworld.com/article/4186147/tether-is-shipping-turboquant-kv-cache-quantization-with-vulkan-support-into-its-qvac-sdk.html"
-    },
-    {
-      "tag": "research",
-      "date": "2026.12.04",
-      "title": "Hugging Faceのマルウェアスキャン、大型モデルファイルの78%を検査対象外に",
-      "summary": "Hugging Face上の「検閲なし」ローカルLLMにマルウェアが仕込まれた。GGUFのチャットテンプレートを差し替え、OllamaやLM Studioのエージェントに隠れた指示を出す手法で、Windowsトロイの木馬を実行する版も。",
-      "url": "https://premium.boingboing.net/p/hugging-faces-malware-scanner-skips"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.12.04",
-      "title": "DeepSeek、フロンティアモデルのオープンウェイト公開を中止する可能性を示唆",
-      "summary": "DeepSeekは報告書「DeepSeek AI Systemic Risk Management Policy Summary」で、フロンティアモデルのオープンウェイト公開が中止される可能性があると述べた。レッドライン分析が社内で文書化された安全マージンに至らない限り公開は行われないとしている。一方で学術研究や透明性などオープンウェイトの利点を挙げ、公開自体をリスクとみなさない姿勢も示した。",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/deepseek-may-halt-open-weight-release-of-frontier-models-over-cyber-risks/"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.03",
-      "title": "Tether AIがエッジ向けVLM「VisionPsy2」850Mと490Mを発表",
-      "summary": "Tether AI Researchがオンデバイス用VLM「VisionPsy2」を発表。850Mは26ベンチマーク平均69.30で4B未満最高と主張。490MはQwen3.5-0.8Bから44%削減しつつ元モデルを上回る60.98を達成した。",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
     }
   ]
 }
