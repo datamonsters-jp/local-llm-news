@@ -1,5 +1,5 @@
 {
-  "updated": "2026.12.06",
+  "updated": "2026.12.07",
   "ticker": [
     "⚡ Amazon、1.1兆パラMoE「Ergo」を公開",
     "🟢 Salesforce SOV-Omni-1-Mini公開",
@@ -533,13 +533,27 @@
     }
   ],
   "featured": {
-    "tag": "trend",
-    "date": "2026.12.05",
-    "title": "Amazon「Ergo」とSalesforceのオープンウェイトモデルが公開、トークン販売の経済性に挑戦",
-    "summary": "AWS re:InventでAmazonがオープンウェイトMoE推論モデル「Ergo」（総パラメータ1.1兆、100万トークンコンテキスト）を公開。ソフトウェア工学とエージェントAI向けで、Hugging Faceから無償取得可能。2日後にはSalesforceもApache 2.0の音声・推論モデル「SOV-Omni-1-Mini」を公開。",
-    "url": "https://finance.yahoo.com/technology/ai/articles/open-weight-models-amazon-salesforce-202445328.html"
+    "tag": "model",
+    "date": "2026.12.04",
+    "title": "Qwen4-35B-A3B公開: マルチモーダルMoE、1Mトークンコンテキスト、Apache-2.0",
+    "summary": "Alibaba Qwen TeamのQwen4-35B-A3BがHugging Faceで公開された。Qwen3.8-Flash-Nextの設計を本番投入したネイティブマルチモーダルMoEモデルで、約35Bのメインパラメータ、約3.8Bのアクティブパラメータ、約20.5BのPLEパラメータ（合計約56B）を持つ。テキスト・画像・動画入力と1Mトークンコンテキストに対応し、ライセンスはApache-2.0。",
+    "url": "https://huggingface.co/blog/qwen4"
   },
   "articles": [
+    {
+      "tag": "tool",
+      "date": "2026.12.06",
+      "title": "Ollama 0.40.22リリース: Qwen4対応やMetal高速化",
+      "summary": "Ollama v0.40.22が公開。Qwen4の推論effortレベル表示、MetalでのInkling 2 Mini高速化、MLXの会話キャッシュ永続化、EmbeddingGemma 2画像の280トークン予算適用を含む。",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"
+    },
+    {
+      "tag": "trend",
+      "date": "2026.12.05",
+      "title": "ローカルLLMを日常ツールに変える追加要素を検証、素のモデルは7課題中1問のみ正解",
+      "summary": "MakeUseOfが、OllamaとOpen WebUI環境でローカルLLMを日常ツールにする追加要素を検証。Gemma 4 E2Bを使い、架空の賃借人の書類による7課題でテストした結果、素のモデルは1問のみ正解だった。",
+      "url": "https://www.makeuseof.com/local-llm-novelty-to-daily-tool-additions/"
+    },
     {
       "tag": "research",
       "date": "2026.12.05",
@@ -576,6 +590,13 @@
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
     },
     {
+      "tag": "trend",
+      "date": "2026.12.05",
+      "title": "Amazon「Ergo」とSalesforceのオープンウェイトモデルが公開、トークン販売の経済性に挑戦",
+      "summary": "AWS re:InventでAmazonがオープンウェイトMoE推論モデル「Ergo」（総パラメータ1.1兆、100万トークンコンテキスト）を公開。ソフトウェア工学とエージェントAI向けで、Hugging Faceから無償取得可能。2日後にはSalesforceもApache 2.0の音声・推論モデル「SOV-Omni-1-Mini」を公開。",
+      "url": "https://finance.yahoo.com/technology/ai/articles/open-weight-models-amazon-salesforce-202445328.html"
+    },
+    {
       "tag": "model",
       "date": "2026.12.04",
       "title": "MiniMax M4発表: NVIDIA以外のチップ向け最適化をうたう新モデル",
@@ -588,27 +609,6 @@
       "title": "AMDのローカルAIアプリ「Lemonade」初速レビュー: 設定項目は少なくNVIDIA非対応",
       "summary": "InfoWorldがAMD製ローカルAI実行アプリLemonadeを紹介。GUI・CLI・サーバーとして動作し、OpenAIやOllama互換API、GGUF/ONNXに対応。設定項目が少なくNVIDIA GPU非対応など制約が多いと評価。",
       "url": "https://www.infoworld.com/article/4169474/first-look-lemonade-serves-up-local-ai-with-limitations.html"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.04",
-      "title": "Salesforce、音声でアクション実行するSOV-Omni-1-Mini公開",
-      "summary": "Salesforceが音声認識・推論・ツール実行を統合したオープンウェイトモデルSOV-Omni-1-Miniを公開。31.4Bパラメータで音声エンコーダとGemma 4を統合し、Apache 2.0ライセンスでHugging Faceから入手可能。",
-      "url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.04",
-      "title": "Ai2、オープンウェイトのMolmo 3を公開: 4B/8Bの3D視覚・空間推論VLM",
-      "summary": "Ai2が12月3日、3D知覚・視覚グラウンディング・空間推論向けオープンウェイトVLM「Molmo 3」の4B/8Bを公開。点・マスク・深度・法線・3Dバウンディングボックス等を出力でき、8BはDepth-Evalで83.0。データと学習コードは今後公開。",
-      "url": "https://www.unite.ai/ai2-releases-open-weight-molmo-3-for-3d-vision-and-spatial-reasoning/"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.12.04",
-      "title": "Tether、QVACにGoogleのTurboQuant KVキャッシュ圧縮を統合",
-      "summary": "TetherがローカルAIフレームワークQVACの推論エンジンにGoogleのKVキャッシュ圧縮TurboQuantを統合。QVAC SDK v0.12.0に含まれ、VRAM消費を最大5分の1に抑えつつ精度低下を最小限に抑えるとしている。",
-      "url": "https://www.networkworld.com/article/4186147/tether-is-shipping-turboquant-kv-cache-quantization-with-vulkan-support-into-its-qvac-sdk.html"
     }
   ]
 }
