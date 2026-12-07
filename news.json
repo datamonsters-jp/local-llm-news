@@ -1,11 +1,9 @@
 {
-  "updated": "2026.12.07",
+  "updated": "2026.12.08",
   "ticker": [
-    "⚡ Amazon、1.1兆パラMoE「Ergo」を公開",
-    "🟢 Salesforce SOV-Omni-1-Mini公開",
-    "🔥 Qwen4-35B-A3B重みにRISC-V実装",
-    "💾 vLLM v0.35.0rc1でSM90復旧",
-    "🖥️ V-Color 128GB DDR5で1TB構成"
+    "🟢 Cohere、音声認識「Transcribe 2」公開",
+    "🔥 MiniMax-M4発表 2.74兆・アクティブ66B",
+    "🖥️ Alibaba「Qwen4-35B-A3B」発表"
   ],
   "ranking_general": [
     {
@@ -534,12 +532,26 @@
   ],
   "featured": {
     "tag": "model",
-    "date": "2026.12.04",
-    "title": "Qwen4-35B-A3B公開: マルチモーダルMoE、1Mトークンコンテキスト、Apache-2.0",
-    "summary": "Alibaba Qwen TeamのQwen4-35B-A3BがHugging Faceで公開された。Qwen3.8-Flash-Nextの設計を本番投入したネイティブマルチモーダルMoEモデルで、約35Bのメインパラメータ、約3.8Bのアクティブパラメータ、約20.5BのPLEパラメータ（合計約56B）を持つ。テキスト・画像・動画入力と1Mトークンコンテキストに対応し、ライセンスはApache-2.0。",
-    "url": "https://huggingface.co/blog/qwen4"
+    "date": "2026.12.07",
+    "title": "Cohere、音声認識のオープンウェイトモデル「Transcribe 2」シリーズを公開",
+    "summary": "Cohereがオープンウェイトの音声認識モデル「Transcribe 2」（20億パラメータ）と「Transcribe 2 Nano」（4.5億パラメータ）を公開。14言語に対応し、単語レベルのタイムスタンプ、話し言語の自動検出、逐語/クリーンの出力モードを備え、別途アライメントモデルなしで単語の位置を特定できる。ライセンスはApache 2.0で、オンデバイスやユーザーのクラウド環境で実行可能。",
+    "url": "https://www.unite.ai/cohere-releases-open-weight-transcribe-2-models-with-word-timestamps/"
   },
   "articles": [
+    {
+      "tag": "research",
+      "date": "2026.12.08",
+      "title": "4GB VRAMのノートPCで9つの小型LLMをスマートホーム音声アシスタントとして比較検証",
+      "summary": "MakeUseOfが4GB VRAMのノートPC上で9つの小型LLMをスマートホーム音声アシスタント用に比較。操作や状態確認、存在しないデバイスへの指示など17のリクエストで検証し、1つだけが実用に耐えたと報告した。",
+      "url": "https://www.makeuseof.com/most-useful-local-llm-does-one-thing-weighs-barely-gigabyte/"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.07",
+      "title": "MiniMaxが新フラッグシップ「MiniMax-M4」発表: 総2.74兆パラメータのMoE",
+      "summary": "中国のMiniMaxが新フラッグシップ「MiniMax-M4」を発表。総2.74兆パラメータ、推論時アクティブ66BのMoE構成で、最大100万トークンの長文コンテキストとマルチモーダル処理に対応。強化学習に事前学習の約20%の計算量を投じた。",
+      "url": "https://note.com/uru_shirase/n/n5d5970680275?hl=en"
+    },
     {
       "tag": "tool",
       "date": "2026.12.06",
@@ -595,20 +607,6 @@
       "title": "Amazon「Ergo」とSalesforceのオープンウェイトモデルが公開、トークン販売の経済性に挑戦",
       "summary": "AWS re:InventでAmazonがオープンウェイトMoE推論モデル「Ergo」（総パラメータ1.1兆、100万トークンコンテキスト）を公開。ソフトウェア工学とエージェントAI向けで、Hugging Faceから無償取得可能。2日後にはSalesforceもApache 2.0の音声・推論モデル「SOV-Omni-1-Mini」を公開。",
       "url": "https://finance.yahoo.com/technology/ai/articles/open-weight-models-amazon-salesforce-202445328.html"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.04",
-      "title": "MiniMax M4発表: NVIDIA以外のチップ向け最適化をうたう新モデル",
-      "summary": "MiniMaxが新モデルM4を発表。NVIDIA以外のチップ向けに最適化されたと説明されている。ただしオープンウェイトとして宣伝されている一方、記事の時点ではモデルの重みと正式なライセンスファイルが公開されていない状況が指摘されている。",
-      "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.12.04",
-      "title": "AMDのローカルAIアプリ「Lemonade」初速レビュー: 設定項目は少なくNVIDIA非対応",
-      "summary": "InfoWorldがAMD製ローカルAI実行アプリLemonadeを紹介。GUI・CLI・サーバーとして動作し、OpenAIやOllama互換API、GGUF/ONNXに対応。設定項目が少なくNVIDIA GPU非対応など制約が多いと評価。",
-      "url": "https://www.infoworld.com/article/4169474/first-look-lemonade-serves-up-local-ai-with-limitations.html"
     }
   ]
 }
