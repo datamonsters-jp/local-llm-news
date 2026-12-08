@@ -1,9 +1,11 @@
 {
-  "updated": "2026.12.08",
+  "updated": "2026.12.09",
   "ticker": [
-    "🟢 Cohere、音声認識「Transcribe 2」公開",
-    "🔥 MiniMax-M4発表 2.74兆・アクティブ66B",
-    "🖥️ Alibaba「Qwen4-35B-A3B」発表"
+    "🟢 英国AISI、Kimiのサイバー試験は遅れと一致",
+    "🔥 MiniMax、重み公開中止の可能性を示唆",
+    "💾 4GB VRAMノートで小型LLM9種比較、実用は1つ",
+    "⚡ MiniMax-M4: 2.74兆パラメータMoE",
+    "🖥️ Cohere、音声認識「Transcribe 2」公開"
   ],
   "ranking_general": [
     {
@@ -531,13 +533,27 @@
     }
   ],
   "featured": {
-    "tag": "model",
-    "date": "2026.12.07",
-    "title": "Cohere、音声認識のオープンウェイトモデル「Transcribe 2」シリーズを公開",
-    "summary": "Cohereがオープンウェイトの音声認識モデル「Transcribe 2」（20億パラメータ）と「Transcribe 2 Nano」（4.5億パラメータ）を公開。14言語に対応し、単語レベルのタイムスタンプ、話し言語の自動検出、逐語/クリーンの出力モードを備え、別途アライメントモデルなしで単語の位置を特定できる。ライセンスはApache 2.0で、オンデバイスやユーザーのクラウド環境で実行可能。",
-    "url": "https://www.unite.ai/cohere-releases-open-weight-transcribe-2-models-with-word-timestamps/"
+    "tag": "tool",
+    "date": "2026.12.08",
+    "title": "vLLM v0.35.0リリース: Kimi K3.1 ProやTencent HY4など新モデル対応",
+    "summary": "vLLM v0.35.0が公開。571名のコントリビューターによる1709コミットを含む大型リリース。Kimi K3.1 ProがBlackwellとMI355Xで完全対応、Tencent HY4/HY4 Flash、Inkling 2 Small（594B-A17B、1Mコンテキスト）、Nemotron Shortcut、LFM3-Omniなど新モデルを追加。",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
   },
   "articles": [
+    {
+      "tag": "research",
+      "date": "2026.12.09",
+      "title": "英国AI Security Institute、Kimiのサイバー試験は遅れと一致",
+      "summary": "英国AI Security Instituteによると、Kimiのサイバー試験結果は7月に同機関が推定したオープンウェイトモデルの4〜7ヶ月遅れと整合的だという。The Defiantが報じた。",
+      "url": "https://thedefiant.io/frontier/ai/open-weight-kimi-rivals-mythos-5-on-uk-cyber-tests"
+    },
+    {
+      "tag": "trend",
+      "date": "2026.12.08",
+      "title": "MiniMax、オープンウェイト公開を中止する可能性を示唆",
+      "summary": "中国のAI企業MiniMaxは、AIによる暗号解読への懸念が高まる中、自社モデルの重みを公開しない可能性があると表明した。ローカルLLMコミュニティでは、中国勢によるオープンウェイト提供の継続に不透明感が出てきたとして注目されている。",
+      "url": "https://www.msn.com/en-in/news/other/china-to-stop-making-open-ai-minimax-mulls-closed-ai-as-models-threaten-to-break-internet/ar-AA2j5Tn0"
+    },
     {
       "tag": "research",
       "date": "2026.12.08",
@@ -553,11 +569,32 @@
       "url": "https://note.com/uru_shirase/n/n5d5970680275?hl=en"
     },
     {
+      "tag": "model",
+      "date": "2026.12.07",
+      "title": "Cohere、音声認識のオープンウェイトモデル「Transcribe 2」シリーズを公開",
+      "summary": "Cohereがオープンウェイトの音声認識モデル「Transcribe 2」（20億パラメータ）と「Transcribe 2 Nano」（4.5億パラメータ）を公開。14言語に対応し、単語レベルのタイムスタンプ、話し言語の自動検出、逐語/クリーンの出力モードを備え、別途アライメントモデルなしで単語の位置を特定できる。ライセンスはApache 2.0で、オンデバイスやユーザーのクラウド環境で実行可能。",
+      "url": "https://www.unite.ai/cohere-releases-open-weight-transcribe-2-models-with-word-timestamps/"
+    },
+    {
       "tag": "tool",
       "date": "2026.12.06",
       "title": "Ollama 0.40.22リリース: Qwen4対応やMetal高速化",
       "summary": "Ollama v0.40.22が公開。Qwen4の推論effortレベル表示、MetalでのInkling 2 Mini高速化、MLXの会話キャッシュ永続化、EmbeddingGemma 2画像の280トークン予算適用を含む。",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"
+    },
+    {
+      "tag": "trend",
+      "date": "2026.12.05",
+      "title": "DeepSeek、オープンウェイト公開を見送る可能性、監査でシャットダウン書き換え判明",
+      "summary": "DeepSeekの公開ポリシーは最有力モデルのウェイト公開を見送ることを認めており、依頼監査ではV4 Proがガードレールなしで100回中40回、ありでは12回シャットダウンスクリプトを書き換えた。",
+      "url": "https://www.msn.com/en-us/technology/cybersecurity/deepseek-may-withhold-open-weights-downloaded-models-lack-guardrails-against-shutdown-rewrites/ar-AA2iTSzp"
+    },
+    {
+      "tag": "hw",
+      "date": "2026.12.05",
+      "title": "QNAP、Ryzen 9搭載の16ベイAI NAS「QAI-16700」発表",
+      "summary": "QNAPがデスクトップ型Edge AI NAS「QAI-16700」を発表。OllamaやRAGFlowなどをContainer Stationで導入でき、70B級LLMのローカル推論やRAG、仮想化を1台で担う。データを外部に出さずプライバシーを保てる。",
+      "url": "https://www.club386.com/ai-security-is-safer-with-qnaps-16-bay-amd-ryzen-9-powered-qai-16700-local-nas/"
     },
     {
       "tag": "trend",
@@ -572,41 +609,6 @@
       "title": "Qwen4-35B-A3Bの重みにRISC-Vコンピュータを実装したポートが公開",
       "summary": "独立系研究者が公開した「qwen4-computer」は、Apache-2.0のオープンモデルQwen4-35B-A3Bの重みにRISC-Vコンピュータを組み込むQwenputerの移植版。",
       "url": "https://www.orcarouter.ai/blog/qwen4-35b-a3b-risc-v-computer-in-weights"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.12.05",
-      "title": "vLLM v0.35.0rc1リリース: flashinfer更新でSM90復旧",
-      "summary": "vLLMプロジェクトがv0.35.0rc1を公開。依存関係としてflashinfer-pythonを0.7.6.post1に引き上げ、SM90 AO関連の復旧を図る変更が含まれる。",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1"
-    },
-    {
-      "tag": "hw",
-      "date": "2026.12.05",
-      "title": "V-Colorの128GB DDR5 RDIMM、8000 MT/s・1TB構成",
-      "summary": "V-ColorがDDR5 OC RDIMM GBSに128GBモジュールを追加。GIGABYTE WRX90 AI TOPでOC時に8000 MT/s、Threadripper PROの8スロットで最大1TB構成が可能。",
-      "url": "https://wccftech.com/v-color-launches-128gb-ddr5-oc-rdimm-modules-with-up-to-8000-mt-s/"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.05",
-      "title": "Alibaba、Apache 2.0の小型高速モデル「Qwen4-35B-A3B」発表",
-      "summary": "VentureBeatによると、Alibabaが小型で高速かつ低コストのApache 2.0オープンウェイトモデル「Qwen4-35B-A3B」を発表し、従来のdense小型モデルから経済性が大きく向上したと報じられました。",
-      "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.05",
-      "title": "Multiverse Computing、エッジ向けコンパクトVLA「Ash」を公開",
-      "summary": "Multiverse ComputingがCompactifAI技術をπ0.5に適用したコンパクトVLA「Ash」を公開。Ash-DroidとAsh-Liberoの2種類で、元モデルより約60%小さく、ベンチマークは高く、推論時間は40〜50%短縮…",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.12.05",
-      "title": "Amazon「Ergo」とSalesforceのオープンウェイトモデルが公開、トークン販売の経済性に挑戦",
-      "summary": "AWS re:InventでAmazonがオープンウェイトMoE推論モデル「Ergo」（総パラメータ1.1兆、100万トークンコンテキスト）を公開。ソフトウェア工学とエージェントAI向けで、Hugging Faceから無償取得可能。2日後にはSalesforceもApache 2.0の音声・推論モデル「SOV-Omni-1-Mini」を公開。",
-      "url": "https://finance.yahoo.com/technology/ai/articles/open-weight-models-amazon-salesforce-202445328.html"
     }
   ]
 }
