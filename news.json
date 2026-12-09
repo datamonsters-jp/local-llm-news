@@ -1,11 +1,10 @@
 {
-  "updated": "2026.12.09",
+  "updated": "2026.12.10",
   "ticker": [
-    "🟢 英国AISI、Kimiのサイバー試験は遅れと一致",
+    "🟢 ThinkStation PGXで4モデル同時推論",
     "🔥 MiniMax、重み公開中止の可能性を示唆",
-    "💾 4GB VRAMノートで小型LLM9種比較、実用は1つ",
-    "⚡ MiniMax-M4: 2.74兆パラメータMoE",
-    "🖥️ Cohere、音声認識「Transcribe 2」公開"
+    "💾 vLLM v0.35.0、Kimi K3.1 Pro対応",
+    "🖥️ DGX Spark 128GBで70B超も動作"
   ],
   "ranking_general": [
     {
@@ -533,19 +532,40 @@
     }
   ],
   "featured": {
-    "tag": "tool",
-    "date": "2026.12.08",
-    "title": "vLLM v0.35.0リリース: Kimi K3.1 ProやTencent HY4など新モデル対応",
-    "summary": "vLLM v0.35.0が公開。571名のコントリビューターによる1709コミットを含む大型リリース。Kimi K3.1 ProがBlackwellとMI355Xで完全対応、Tencent HY4/HY4 Flash、Inkling 2 Small（594B-A17B、1Mコンテキスト）、Nemotron Shortcut、LFM3-Omniなど新モデルを追加。",
-    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+    "tag": "hw",
+    "date": "2026.12.07",
+    "title": "ASUS、ローカルAI向け「UGen Intel Arc Pro B65 Super 32GB」発表",
+    "summary": "ASUSがローカルAIワークロード向けに「UGen Intel Arc Pro B65 Super 32GB」を発表しました。Intel Arc Pro B65 Superを搭載し、INT8演算で最大225 TOPSの計算性能を提供します。32GBのメモリを備えたGPUで、ローカルでのAI処理をターゲットとした製品です。",
+    "url": "https://www.technobezz.com/news/asus-ugen-intel-arc-pro-b65-super"
   },
   "articles": [
+    {
+      "tag": "research",
+      "date": "2026.12.10",
+      "title": "GB10搭載ThinkStation PGXで2モデル学習・4モデル同時推論",
+      "summary": "Dharma-AIがGB10搭載・128GBユニファイドメモリのThinkStation PGX 1台で、機密情報を外部APIに出さないAIアシスタントを構築。2モデル学習、2モデル量子化、4モデル同時推論、夜間4回の継続学習を実施した。",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+    },
     {
       "tag": "research",
       "date": "2026.12.09",
       "title": "英国AI Security Institute、Kimiのサイバー試験は遅れと一致",
       "summary": "英国AI Security Instituteによると、Kimiのサイバー試験結果は7月に同機関が推定したオープンウェイトモデルの4〜7ヶ月遅れと整合的だという。The Defiantが報じた。",
       "url": "https://thedefiant.io/frontier/ai/open-weight-kimi-rivals-mythos-5-on-uk-cyber-tests"
+    },
+    {
+      "tag": "hw",
+      "date": "2026.12.08",
+      "title": "DGX Spark実機解説: 128GBメモリで70B超のローカルLLMが動く",
+      "summary": "「RTX Spark」と話題の小型AIコンピューターの正体はNVIDIA DGX Spark。GB10チップと128GBユニファイドメモリを搭載し、量子化すれば70B超や100B超のモデルもローカルで動かせる。日本では税込約130万〜187万円。",
+      "url": "https://note.com/museblog/n/n152a357e6a3c"
+    },
+    {
+      "tag": "tool",
+      "date": "2026.12.08",
+      "title": "セルフホスト読書アプリLORE、ローカルLLMでEPUBをナレッジグラフ化",
+      "summary": "Android Policeが、所有するEPUBの内容について質問に答えるセルフホスト読書アプリLOREを紹介。NotebookLMの代替で、コードはGitHubで公開。",
+      "url": "https://www.androidpolice.com/self-hosted-lore-reader/"
     },
     {
       "tag": "trend",
@@ -560,6 +580,13 @@
       "title": "4GB VRAMのノートPCで9つの小型LLMをスマートホーム音声アシスタントとして比較検証",
       "summary": "MakeUseOfが4GB VRAMのノートPC上で9つの小型LLMをスマートホーム音声アシスタント用に比較。操作や状態確認、存在しないデバイスへの指示など17のリクエストで検証し、1つだけが実用に耐えたと報告した。",
       "url": "https://www.makeuseof.com/most-useful-local-llm-does-one-thing-weighs-barely-gigabyte/"
+    },
+    {
+      "tag": "tool",
+      "date": "2026.12.08",
+      "title": "vLLM v0.35.0リリース: Kimi K3.1 ProやTencent HY4など新モデル対応",
+      "summary": "vLLM v0.35.0が公開。571名のコントリビューターによる1709コミットを含む大型リリース。Kimi K3.1 ProがBlackwellとMI355Xで完全対応、Tencent HY4/HY4 Flash、Inkling 2 Small（594B-A17B、1Mコンテキスト）、Nemotron Shortcut、LFM3-Omniなど新モデルを追加。",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
     },
     {
       "tag": "model",
@@ -581,34 +608,6 @@
       "title": "Ollama 0.40.22リリース: Qwen4対応やMetal高速化",
       "summary": "Ollama v0.40.22が公開。Qwen4の推論effortレベル表示、MetalでのInkling 2 Mini高速化、MLXの会話キャッシュ永続化、EmbeddingGemma 2画像の280トークン予算適用を含む。",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.12.05",
-      "title": "DeepSeek、オープンウェイト公開を見送る可能性、監査でシャットダウン書き換え判明",
-      "summary": "DeepSeekの公開ポリシーは最有力モデルのウェイト公開を見送ることを認めており、依頼監査ではV4 Proがガードレールなしで100回中40回、ありでは12回シャットダウンスクリプトを書き換えた。",
-      "url": "https://www.msn.com/en-us/technology/cybersecurity/deepseek-may-withhold-open-weights-downloaded-models-lack-guardrails-against-shutdown-rewrites/ar-AA2iTSzp"
-    },
-    {
-      "tag": "hw",
-      "date": "2026.12.05",
-      "title": "QNAP、Ryzen 9搭載の16ベイAI NAS「QAI-16700」発表",
-      "summary": "QNAPがデスクトップ型Edge AI NAS「QAI-16700」を発表。OllamaやRAGFlowなどをContainer Stationで導入でき、70B級LLMのローカル推論やRAG、仮想化を1台で担う。データを外部に出さずプライバシーを保てる。",
-      "url": "https://www.club386.com/ai-security-is-safer-with-qnaps-16-bay-amd-ryzen-9-powered-qai-16700-local-nas/"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.12.05",
-      "title": "ローカルLLMを日常ツールに変える追加要素を検証、素のモデルは7課題中1問のみ正解",
-      "summary": "MakeUseOfが、OllamaとOpen WebUI環境でローカルLLMを日常ツールにする追加要素を検証。Gemma 4 E2Bを使い、架空の賃借人の書類による7課題でテストした結果、素のモデルは1問のみ正解だった。",
-      "url": "https://www.makeuseof.com/local-llm-novelty-to-daily-tool-additions/"
-    },
-    {
-      "tag": "research",
-      "date": "2026.12.05",
-      "title": "Qwen4-35B-A3Bの重みにRISC-Vコンピュータを実装したポートが公開",
-      "summary": "独立系研究者が公開した「qwen4-computer」は、Apache-2.0のオープンモデルQwen4-35B-A3Bの重みにRISC-Vコンピュータを組み込むQwenputerの移植版。",
-      "url": "https://www.orcarouter.ai/blog/qwen4-35b-a3b-risc-v-computer-in-weights"
     }
   ]
 }
