@@ -1,10 +1,10 @@
 {
-  "updated": "2026.12.10",
+  "updated": "2026.12.11",
   "ticker": [
-    "🟢 ThinkStation PGXで4モデル同時推論",
-    "🔥 MiniMax、重み公開中止の可能性を示唆",
-    "💾 vLLM v0.35.0、Kimi K3.1 Pro対応",
-    "🖥️ DGX Spark 128GBで70B超も動作"
+    "⚡ TRACE法案：モデルDLにKYC義務か",
+    "🟢 Ai2次期OlmoはMoE 72.6B/4.1B",
+    "💾 NVIDIA、Nemotron学習データ72件公開",
+    "🖥️ DGX Spark 128GBで70B超もローカル動作"
   ],
   "ranking_general": [
     {
@@ -532,19 +532,54 @@
     }
   ],
   "featured": {
-    "tag": "hw",
-    "date": "2026.12.07",
-    "title": "ASUS、ローカルAI向け「UGen Intel Arc Pro B65 Super 32GB」発表",
-    "summary": "ASUSがローカルAIワークロード向けに「UGen Intel Arc Pro B65 Super 32GB」を発表しました。Intel Arc Pro B65 Superを搭載し、INT8演算で最大225 TOPSの計算性能を提供します。32GBのメモリを備えたGPUで、ローカルでのAI処理をターゲットとした製品です。",
-    "url": "https://www.technobezz.com/news/asus-ugen-intel-arc-pro-b65-super"
+    "tag": "trend",
+    "date": "2026.12.11",
+    "title": "米TRACE法案（H.R. 11301）：オープンウェイトAIモデルのダウンロードにKYC登録義務か",
+    "summary": "米下院に提出されたTRACE Act（H.R. 11301）が委員会に付託。Gottheimer議員とMoolenaar議員が12月9日に発表した法案は、Hugging FaceやGitHubなど対象プラットフォームに特定AIモデルのアップロード・ダウンロード者の登録（KYC）を義務付ける内容。12月10日時点で法案本文は未公開で、まだ法律ではない。",
+    "url": "https://kingy.ai/blog/trace-act-open-weight-ai-model-downloads/"
   },
   "articles": [
+    {
+      "tag": "model",
+      "date": "2026.12.11",
+      "title": "NVIDIA、Nemotron 3/3.5の学習データ72データセットを公開",
+      "summary": "NVIDIAがNemotron 3 Nano、3 Super、3 Ultra、3.5 Super VLの学習データをHugging Faceで公開。7モデル関連の72データセットが入手可能で…",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+    },
+    {
+      "tag": "research",
+      "date": "2026.12.11",
+      "title": "Ai2が次期OlmoをGoogle Cloud TPUで事前学習、MoE 72.6B/4.1B",
+      "summary": "Ai2がGoogle Cloudとの協業で次期Olmoを公開。総72.6B・アクティブ4.1BのMoEで、3,072基のTPU v4を使い14兆トークンを17.8日で学習。Olmo 3 32B相当以上を約70%少ない計算量で達成と報告。",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.10",
+      "title": "Kimi K3.1 Pro、サイバー試験でClaude Mythos 5に匹敵",
+      "summary": "AI Security Instituteの報告によると、Moonshot AIのオープンウェイトKimi K3.1 Proが3種のサイバー試験でClaude Mythos 5に匹敵し、一部で上回った。重みは11月公開で誰でも入手可能。",
+      "url": "https://gizmodo.com/remember-that-anthropic-ai-thats-too-dangerous-to-release-china-has-an-open-weight-rival-anyone-can-download-2000850813"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.10",
+      "title": "Tether AI Research、オープンな音声認識「TranscribePsy2」を公開",
+      "summary": "Tether AI Researchがオープンウェイトの音声認識モデルTranscribePsy2を公開。0.6Bは25言語対応でOpen ASR Leaderboard全25テストセットの誤りを削減し…",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+    },
     {
       "tag": "research",
       "date": "2026.12.10",
       "title": "GB10搭載ThinkStation PGXで2モデル学習・4モデル同時推論",
       "summary": "Dharma-AIがGB10搭載・128GBユニファイドメモリのThinkStation PGX 1台で、機密情報を外部APIに出さないAIアシスタントを構築。2モデル学習、2モデル量子化、4モデル同時推論、夜間4回の継続学習を実施した。",
       "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+    },
+    {
+      "tag": "trend",
+      "date": "2026.12.09",
+      "title": "OpenRouter年次報告: オープンウェイトモデルがトークン処理の78%を占める",
+      "summary": "OpenRouterの年次報告「State of AI 2026」によると、オープンウェイトモデルが処理トークンの78%を占めた一方、支出ではクローズドモデルが約70%のシェアを維持した。",
+      "url": "https://xenospectrum.com/en/openrouter-open-weight-tokens-spend/"
     },
     {
       "tag": "research",
@@ -573,41 +608,6 @@
       "title": "MiniMax、オープンウェイト公開を中止する可能性を示唆",
       "summary": "中国のAI企業MiniMaxは、AIによる暗号解読への懸念が高まる中、自社モデルの重みを公開しない可能性があると表明した。ローカルLLMコミュニティでは、中国勢によるオープンウェイト提供の継続に不透明感が出てきたとして注目されている。",
       "url": "https://www.msn.com/en-in/news/other/china-to-stop-making-open-ai-minimax-mulls-closed-ai-as-models-threaten-to-break-internet/ar-AA2j5Tn0"
-    },
-    {
-      "tag": "research",
-      "date": "2026.12.08",
-      "title": "4GB VRAMのノートPCで9つの小型LLMをスマートホーム音声アシスタントとして比較検証",
-      "summary": "MakeUseOfが4GB VRAMのノートPC上で9つの小型LLMをスマートホーム音声アシスタント用に比較。操作や状態確認、存在しないデバイスへの指示など17のリクエストで検証し、1つだけが実用に耐えたと報告した。",
-      "url": "https://www.makeuseof.com/most-useful-local-llm-does-one-thing-weighs-barely-gigabyte/"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.12.08",
-      "title": "vLLM v0.35.0リリース: Kimi K3.1 ProやTencent HY4など新モデル対応",
-      "summary": "vLLM v0.35.0が公開。571名のコントリビューターによる1709コミットを含む大型リリース。Kimi K3.1 ProがBlackwellとMI355Xで完全対応、Tencent HY4/HY4 Flash、Inkling 2 Small（594B-A17B、1Mコンテキスト）、Nemotron Shortcut、LFM3-Omniなど新モデルを追加。",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.07",
-      "title": "MiniMaxが新フラッグシップ「MiniMax-M4」発表: 総2.74兆パラメータのMoE",
-      "summary": "中国のMiniMaxが新フラッグシップ「MiniMax-M4」を発表。総2.74兆パラメータ、推論時アクティブ66BのMoE構成で、最大100万トークンの長文コンテキストとマルチモーダル処理に対応。強化学習に事前学習の約20%の計算量を投じた。",
-      "url": "https://note.com/uru_shirase/n/n5d5970680275?hl=en"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.07",
-      "title": "Cohere、音声認識のオープンウェイトモデル「Transcribe 2」シリーズを公開",
-      "summary": "Cohereがオープンウェイトの音声認識モデル「Transcribe 2」（20億パラメータ）と「Transcribe 2 Nano」（4.5億パラメータ）を公開。14言語に対応し、単語レベルのタイムスタンプ、話し言語の自動検出、逐語/クリーンの出力モードを備え、別途アライメントモデルなしで単語の位置を特定できる。ライセンスはApache 2.0で、オンデバイスやユーザーのクラウド環境で実行可能。",
-      "url": "https://www.unite.ai/cohere-releases-open-weight-transcribe-2-models-with-word-timestamps/"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.12.06",
-      "title": "Ollama 0.40.22リリース: Qwen4対応やMetal高速化",
-      "summary": "Ollama v0.40.22が公開。Qwen4の推論effortレベル表示、MetalでのInkling 2 Mini高速化、MLXの会話キャッシュ永続化、EmbeddingGemma 2画像の280トークン予算適用を含む。",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"
     }
   ]
 }
