@@ -1,10 +1,11 @@
 {
-  "updated": "2026.12.11",
+  "updated": "2026.12.13",
   "ticker": [
-    "⚡ TRACE法案：モデルDLにKYC義務か",
-    "🟢 Ai2次期OlmoはMoE 72.6B/4.1B",
-    "💾 NVIDIA、Nemotron学習データ72件公開",
-    "🖥️ DGX Spark 128GBで70B超もローカル動作"
+    "⚡ Ollama v0.40.22、MLXページング対応",
+    "🟢 Palantir、オープンウェイト提供へ",
+    "🔥 Grafana、観測基盤向け27Bモデル公開",
+    "💾 NVIDIA、学習データ72セット公開",
+    "🖥️ TRACE法案、DLにKYC義務の可能性"
   ],
   "ranking_general": [
     {
@@ -532,13 +533,27 @@
     }
   ],
   "featured": {
-    "tag": "trend",
+    "tag": "model",
     "date": "2026.12.11",
-    "title": "米TRACE法案（H.R. 11301）：オープンウェイトAIモデルのダウンロードにKYC登録義務か",
-    "summary": "米下院に提出されたTRACE Act（H.R. 11301）が委員会に付託。Gottheimer議員とMoolenaar議員が12月9日に発表した法案は、Hugging FaceやGitHubなど対象プラットフォームに特定AIモデルのアップロード・ダウンロード者の登録（KYC）を義務付ける内容。12月10日時点で法案本文は未公開で、まだ法律ではない。",
-    "url": "https://kingy.ai/blog/trace-act-open-weight-ai-model-downloads/"
+    "title": "Grafana Labs、オープンウェイトの観測基盤向けLLM「O11y-1 Flash」等を公開",
+    "summary": "Grafana Labsが2026年12月10日、観測基盤向けオープンウェイトモデルを公開した。27Bの「O11y-1 Flash」はダッシュボード作成やインシデント調査を目的とし、Apache 2.0でBF16とFP8版を提供。Qwen3.8-27BをLoRAでチューニングしたもので、エージェントの動作を判定する「Gavel-1 Flash」（5B）と「Gavel-1 Nano」（2B）も公開。",
+    "url": "https://appdevelopermagazine.com/grafana-open-weight-models-for-observability/"
   },
   "articles": [
+    {
+      "tag": "trend",
+      "date": "2026.12.12",
+      "title": "PalantirとThinking Machines Labが提携、オープンウェイトモデル提供へ",
+      "summary": "PalantirがThinking Machines Labと提携。AIP経由でオープンウェイトモデル「Inkling」とファインチューニング基盤「Tinker」を商用顧客に提供し、チューニング済みモデルの重みとデータを顧客が所有できる。",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/palantir-partners-with-thinking-machines-lab-to-promote-open-weight-models/"
+    },
+    {
+      "tag": "tool",
+      "date": "2026.12.12",
+      "title": "Ollama v0.40.22: MLX会話ページングとDeepSeek対応",
+      "summary": "Ollama v0.40.22が公開。MLXで非アクティブ会話をディスクに退避し再開時に復元。Apple製ハードでdeepseek-v4.1-flash（マルチモーダルMoE、100万トークンコンテキスト）に対応。",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22"
+    },
     {
       "tag": "model",
       "date": "2026.12.11",
@@ -552,6 +567,13 @@
       "title": "Ai2が次期OlmoをGoogle Cloud TPUで事前学習、MoE 72.6B/4.1B",
       "summary": "Ai2がGoogle Cloudとの協業で次期Olmoを公開。総72.6B・アクティブ4.1BのMoEで、3,072基のTPU v4を使い14兆トークンを17.8日で学習。Olmo 3 32B相当以上を約70%少ない計算量で達成と報告。",
       "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+    },
+    {
+      "tag": "trend",
+      "date": "2026.12.11",
+      "title": "米TRACE法案（H.R. 11301）：オープンウェイトAIモデルのダウンロードにKYC登録義務か",
+      "summary": "米下院に提出されたTRACE Act（H.R. 11301）が委員会に付託。Gottheimer議員とMoolenaar議員が12月9日に発表した法案は、Hugging FaceやGitHubなど対象プラットフォームに特定AIモデルのアップロード・ダウンロード者の登録（KYC）を義務付ける内容。12月10日時点で法案本文は未公開で、まだ法律ではない。",
+      "url": "https://kingy.ai/blog/trace-act-open-weight-ai-model-downloads/"
     },
     {
       "tag": "model",
@@ -575,39 +597,18 @@
       "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
     },
     {
+      "tag": "model",
+      "date": "2026.12.09",
+      "title": "MiniCPM5-15B-A2.5B公開: オンデバイスでIMO・CMO金メダル水準",
+      "summary": "ModelBestとOpenBMBは12月4日、スマホやPCで動くエージェント基盤モデルMiniCPM5-15B-A2.5Bを公開。総15B・アクティブ2.5BのMoEで、IMOとCMOで金メダル水準。Codex等に接続できデータは端末内で完結する。",
+      "url": "https://pr.newsaegis.com/article/ModelBest-and-OpenBMB-Release-MiniCPM5-15B-A25B-the-First-On-Device-Model-to-Reach-Gold-Medal-Level-at-Both-the-IMO-and-the-CMO/6b18d1ed3db28a20d58c3ec7"
+    },
+    {
       "tag": "trend",
       "date": "2026.12.09",
       "title": "OpenRouter年次報告: オープンウェイトモデルがトークン処理の78%を占める",
       "summary": "OpenRouterの年次報告「State of AI 2026」によると、オープンウェイトモデルが処理トークンの78%を占めた一方、支出ではクローズドモデルが約70%のシェアを維持した。",
       "url": "https://xenospectrum.com/en/openrouter-open-weight-tokens-spend/"
-    },
-    {
-      "tag": "research",
-      "date": "2026.12.09",
-      "title": "英国AI Security Institute、Kimiのサイバー試験は遅れと一致",
-      "summary": "英国AI Security Instituteによると、Kimiのサイバー試験結果は7月に同機関が推定したオープンウェイトモデルの4〜7ヶ月遅れと整合的だという。The Defiantが報じた。",
-      "url": "https://thedefiant.io/frontier/ai/open-weight-kimi-rivals-mythos-5-on-uk-cyber-tests"
-    },
-    {
-      "tag": "hw",
-      "date": "2026.12.08",
-      "title": "DGX Spark実機解説: 128GBメモリで70B超のローカルLLMが動く",
-      "summary": "「RTX Spark」と話題の小型AIコンピューターの正体はNVIDIA DGX Spark。GB10チップと128GBユニファイドメモリを搭載し、量子化すれば70B超や100B超のモデルもローカルで動かせる。日本では税込約130万〜187万円。",
-      "url": "https://note.com/museblog/n/n152a357e6a3c"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.12.08",
-      "title": "セルフホスト読書アプリLORE、ローカルLLMでEPUBをナレッジグラフ化",
-      "summary": "Android Policeが、所有するEPUBの内容について質問に答えるセルフホスト読書アプリLOREを紹介。NotebookLMの代替で、コードはGitHubで公開。",
-      "url": "https://www.androidpolice.com/self-hosted-lore-reader/"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.12.08",
-      "title": "MiniMax、オープンウェイト公開を中止する可能性を示唆",
-      "summary": "中国のAI企業MiniMaxは、AIによる暗号解読への懸念が高まる中、自社モデルの重みを公開しない可能性があると表明した。ローカルLLMコミュニティでは、中国勢によるオープンウェイト提供の継続に不透明感が出てきたとして注目されている。",
-      "url": "https://www.msn.com/en-in/news/other/china-to-stop-making-open-ai-minimax-mulls-closed-ai-as-models-threaten-to-break-internet/ar-AA2j5Tn0"
     }
   ]
 }
