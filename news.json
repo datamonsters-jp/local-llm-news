@@ -1,11 +1,9 @@
 {
-  "updated": "2026.12.14",
+  "updated": "2026.12.15",
   "ticker": [
-    "⚡ サックス氏、オープンモデルは米で「絶滅危惧種」と警告",
-    "🟢 Qwen4-35B-A3BでHTC One M8を復旧",
-    "🔥 Qwen3-14Bが首位、DL数ランキング公開",
-    "💾 PalantirとTML提携、オープンウェイト提供",
-    "🖥️ Ollama新版、MLX退避とDeepSeek対応"
+    "🔥 サックス氏「オープンモデルは絶滅危惧種」",
+    "💾 DL数ランキング1位はQwen3-14B",
+    "🖥️ VS Code 1.122でローカルLLMが利用可"
   ],
   "ranking_general": [
     {
@@ -533,19 +531,54 @@
     }
   ],
   "featured": {
-    "tag": "trend",
-    "date": "2026.12.13",
-    "title": "デイビッド・サックス氏、オープンモデルは米国で「絶滅危惧種」と警告",
-    "summary": "元ホワイトハウスAI・暗号資産担当で現在大統領科学技術諮問委員会共同議長のデイビッド・サックス氏が12月11日のAll-Inポッドキャストで、オープンモデルは米国で「最終的に規制により存在できなくなる」と述べた。NvidiaのCFOは米企業の「おそらく80%」がオープンモデルを利用しているとし、TRACE法は敵対国由来モデルを対象とする。",
-    "url": "https://finance.yahoo.com/technology/ai/articles/open-models-endangered-species-washington-121813031.html"
+    "tag": "model",
+    "date": "2026.12.15",
+    "title": "DeepSeek V4.1-Flash-1214がMITライセンスのオープンウェイトで公開、デスクトップ自律操作に対応",
+    "summary": "DeepSeekがV4.1-Flash-1214をMITライセンスのオープンウェイトモデルとして公開しました。デスクトップの自律操作機能を備えています。記事は、パラメータ規模とオープンウェイト構成で最も近い欧米の類似モデルとしてMetaの8160億パラメータのMuse Spark Openを挙げ、ソフトウェアエンジニアリング分野ではDeepSeekがSpark Openを上回るとしています。",
+    "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
   },
   "articles": [
+    {
+      "tag": "tool",
+      "date": "2026.12.15",
+      "title": "Ollama v0.40.23リリース: Qwen MoE向けMetalカーネルや新モデル対応",
+      "summary": "Ollama v0.40.23が公開。mlxrunnerでQwen MoEのルーティッドエキスパートMetalカーネルやQwen4・3.8 flash nextの疎注意向けQSA融合Metalカーネルを追加。",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.13",
+      "title": "DeepSeekが新モデルを発表: Huawei AscendチップとNVIDIA GPU併用で学習",
+      "summary": "DeepSeekが最新モデルをNVIDIA GPUとHuawei Ascendチップの併用で学習したと発表。Huaweiプロセッサ向けAI生成コードのテストや、再帰的な自己改善の探索も進めているとしています。",
+      "url": "https://economictimes.indiatimes.com/world/business/remember-when-deepseek-wiped-589-billion-off-nvidia-nvda-in-a-day-it-just-revealed-a-new-ai-model-trained-with-huawei-chips-alongside-nvidias-while-exploring-self-improving-ai/articleshow/136738887.cms"
+    },
     {
       "tag": "research",
       "date": "2026.12.13",
       "title": "Qwen4-35B-A3Bで文鎮化したHTC One M8を復旧",
       "summary": "Redditユーザーが、2015年からブートループしていたHTC One M8を、検閲なしのQwen4-35B-A3BとHermes Agentで復旧。復旧モードへの移行以外はほぼ自動で進み、500Kコンテキストで75〜105トークン/秒を出したという。",
       "url": "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/"
+    },
+    {
+      "tag": "trend",
+      "date": "2026.12.13",
+      "title": "デイビッド・サックス氏、オープンモデルは米国で「絶滅危惧種」と警告",
+      "summary": "元ホワイトハウスAI・暗号資産担当で現在大統領科学技術諮問委員会共同議長のデイビッド・サックス氏が12月11日のAll-Inポッドキャストで、オープンモデルは米国で「最終的に規制により存在できなくなる」と述べた。NvidiaのCFOは米企業の「おそらく80%」がオープンモデルを利用しているとし、TRACE法は敵対国由来モデルを対象とする。",
+      "url": "https://finance.yahoo.com/technology/ai/articles/open-models-endangered-species-washington-121813031.html"
+    },
+    {
+      "tag": "tool",
+      "date": "2026.12.12",
+      "title": "VS Code 1.122でローカルLLM利用が可能に: GitHubサインイン不要のBYOKモード",
+      "summary": "VS Code 1.122にGitHubサインイン不要のBYOK機能が追加され、Ollamaなどのローカルモデルでチャット、ツール、MCPサーバーをオフライン利用可能に。ただしインライン補完への利用は引き続き不可。",
+      "url": "https://www.infoworld.com/article/4186817/using-visual-studio-codes-air-gapped-ai-model-mode.html"
+    },
+    {
+      "tag": "trend",
+      "date": "2026.12.12",
+      "title": "Claude Codeの制限対策にローカルモデル活用：単純作業を自己ホストで処理",
+      "summary": "XDA Developersの筆者が、ファイルリネームや資料変換といった単純作業にClaudeの高性能モデルを使い制限を無駄に消費していたと振り返り、ローカルモデルで処理する運用を紹介している。",
+      "url": "https://www.xda-developers.com/kept-hitting-my-claude-code-limit-so-gave-the-boring-half-of-the-work-to-a-local-model/"
     },
     {
       "tag": "trend",
@@ -574,41 +607,6 @@
       "title": "NVIDIA、Nemotron 3/3.5の学習データ72データセットを公開",
       "summary": "NVIDIAがNemotron 3 Nano、3 Super、3 Ultra、3.5 Super VLの学習データをHugging Faceで公開。7モデル関連の72データセットが入手可能で…",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
-    },
-    {
-      "tag": "research",
-      "date": "2026.12.11",
-      "title": "Ai2が次期OlmoをGoogle Cloud TPUで事前学習、MoE 72.6B/4.1B",
-      "summary": "Ai2がGoogle Cloudとの協業で次期Olmoを公開。総72.6B・アクティブ4.1BのMoEで、3,072基のTPU v4を使い14兆トークンを17.8日で学習。Olmo 3 32B相当以上を約70%少ない計算量で達成と報告。",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.12.11",
-      "title": "米TRACE法案（H.R. 11301）：オープンウェイトAIモデルのダウンロードにKYC登録義務か",
-      "summary": "米下院に提出されたTRACE Act（H.R. 11301）が委員会に付託。Gottheimer議員とMoolenaar議員が12月9日に発表した法案は、Hugging FaceやGitHubなど対象プラットフォームに特定AIモデルのアップロード・ダウンロード者の登録（KYC）を義務付ける内容。12月10日時点で法案本文は未公開で、まだ法律ではない。",
-      "url": "https://kingy.ai/blog/trace-act-open-weight-ai-model-downloads/"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.11",
-      "title": "Grafana Labs、オープンウェイトの観測基盤向けLLM「O11y-1 Flash」等を公開",
-      "summary": "Grafana Labsが2026年12月10日、観測基盤向けオープンウェイトモデルを公開した。27Bの「O11y-1 Flash」はダッシュボード作成やインシデント調査を目的とし、Apache 2.0でBF16とFP8版を提供。Qwen3.8-27BをLoRAでチューニングしたもので、エージェントの動作を判定する「Gavel-1 Flash」（5B）と「Gavel-1 Nano」（2B）も公開。",
-      "url": "https://appdevelopermagazine.com/grafana-open-weight-models-for-observability/"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.10",
-      "title": "Weight Space Labs、重みを学習した3B基盤モデル「Theta」発表",
-      "summary": "Weight Space Labsは、ニューラルネットの重みを学習する30億パラメータの基盤モデル「Theta」を発表。Hugging Faceの320万超のモデルから厳選した5万のオープンウェイトモデルで学習したと説明している。",
-      "url": "https://letsdatascience.com/news/weight-space-labs-releases-theta-a-foundation-model-of-neura-56780d15"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.10",
-      "title": "Kimi K3.1 Pro、サイバー試験でClaude Mythos 5に匹敵",
-      "summary": "AI Security Instituteの報告によると、Moonshot AIのオープンウェイトKimi K3.1 Proが3種のサイバー試験でClaude Mythos 5に匹敵し、一部で上回った。重みは11月公開で誰でも入手可能。",
-      "url": "https://gizmodo.com/remember-that-anthropic-ai-thats-too-dangerous-to-release-china-has-an-open-weight-rival-anyone-can-download-2000850813"
     }
   ]
 }
