@@ -1,9 +1,10 @@
 {
-  "updated": "2026.12.15",
+  "updated": "2026.12.16",
   "ticker": [
-    "🔥 サックス氏「オープンモデルは絶滅危惧種」",
-    "💾 DL数ランキング1位はQwen3-14B",
-    "🖥️ VS Code 1.122でローカルLLMが利用可"
+    "⚡ レノボ、1220億パラメータLLMが動く超小型PC発表",
+    "🟢 QVAC SDKがブラウザ内ローカルLLM推論に実験対応",
+    "💾 VRAMShareがAMD GPU対応、VRAM直接転送",
+    "🖥️ 長崎大学、gpt-ossで学内完結の生成AI基盤を構築"
   ],
   "ranking_general": [
     {
@@ -533,17 +534,59 @@
   "featured": {
     "tag": "model",
     "date": "2026.12.15",
-    "title": "DeepSeek V4.1-Flash-1214がMITライセンスのオープンウェイトで公開、デスクトップ自律操作に対応",
-    "summary": "DeepSeekがV4.1-Flash-1214をMITライセンスのオープンウェイトモデルとして公開しました。デスクトップの自律操作機能を備えています。記事は、パラメータ規模とオープンウェイト構成で最も近い欧米の類似モデルとしてMetaの8160億パラメータのMuse Spark Openを挙げ、ソフトウェアエンジニアリング分野ではDeepSeekがSpark Openを上回るとしています。",
-    "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+    "title": "NVIDIA、80億パラメータのオープンウェイト意思決定モデル「Nemotron 3.5 Decision」を発表",
+    "summary": "NVIDIAが12月16日、パラメータ数80億のオープンウェイト意思決定モデル「Nemotron 3.5 Decision」を発表した。AIエージェントにおける迅速な意思決定を目的としたモデルで、モデルルーティングや分類などのタスクへの適用が可能。ポストトレーニングによるカスタマイズにも対応している。",
+    "url": "https://www.techflowpost.com/ja-JP/newsletter/149936/nemotron-3-5-decision-ae9cfc7f9513c99c4b6f"
   },
   "articles": [
+    {
+      "tag": "tool",
+      "date": "2026.12.16",
+      "title": "TetherのQVAC SDKがブラウザ内ローカルLLM推論を実験的に対応",
+      "summary": "TetherのQVAC SDK v0.27が、WebAssemblyとWebGPUによるWebアプリ内ローカルLLM推論を実験的に追加。VisionPsy2モデル（490M/850M）やSwift SDKも同梱。",
+      "url": "https://cryptobriefing.com/tether-qvac-sdk-local-llm-browser/"
+    },
+    {
+      "tag": "hw",
+      "date": "2026.12.16",
+      "title": "レノボ、1220億パラメーター級LLMが動く超小型PCを発表",
+      "summary": "レノボがRyzen AI Max+ PRO 495搭載の超小型PC「ThinkCentre X Ultra」を発表。最大128GBメモリーで単体約1220億パラメーターのLLM実行に対応。4台クラスタリングで約3970億パラメーター超も検証済み。",
+      "url": "https://news.yahoo.co.jp/articles/5ec706caaecdeb4429a23df2c5a9186e6a970395"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.15",
+      "title": "トルコ、国産オープンウェイトLLM「BILGE」を発表",
+      "summary": "トルコが自国開発のトルコ語大規模言語モデル「BILGE」を公開し、安全で独立したAIソリューションの実現を目指す。国営アナドル通信の報道によると、産業技術大臣メフメト・ファティ・カジュルが12月11日に言及した。",
+      "url": "https://www.msn.com/en-us/news/other/turkey-launches-open-weight-turkish-ai-model-bilge/ar-AA2jxM02"
+    },
+    {
+      "tag": "research",
+      "date": "2026.12.15",
+      "title": "VRAMShareがAMD GPU対応、GeForceとRadeon間でVRAM直接転送",
+      "summary": "オープンソースのVRAMShareが12月7日の更新でAMD製GPUに対応。Linux上でdma-bufを利用し、NVIDIAとAMDのGPU間でメインメモリを介さずVRAMの直接読み書きを可能にした。",
+      "url": "https://xenospectrum.com/vramshare-nvidia-amd-gpu-dmabuf/"
+    },
+    {
+      "tag": "trend",
+      "date": "2026.12.15",
+      "title": "長崎大学、gpt-ossを学内ワークステーション2台で運用するローカル生成AI基盤を構築",
+      "summary": "長崎大学が、個人情報を含む予防医学データベースから自然言語でデータ抽出できるよう、学内で完結する生成AI基盤を構築。OpenAIのオープンウェイトモデル「gpt-oss」をGB10搭載ワークステーション2台で動かし、200Gbps直結のクラスタを組んだ。",
+      "url": "https://it.impress.co.jp/articles/-/30117"
+    },
     {
       "tag": "tool",
       "date": "2026.12.15",
       "title": "Ollama v0.40.23リリース: Qwen MoE向けMetalカーネルや新モデル対応",
       "summary": "Ollama v0.40.23が公開。mlxrunnerでQwen MoEのルーティッドエキスパートMetalカーネルやQwen4・3.8 flash nextの疎注意向けQSA融合Metalカーネルを追加。",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.15",
+      "title": "DeepSeek V4.1-Flash-1214がMITライセンスのオープンウェイトで公開、デスクトップ自律操作に対応",
+      "summary": "DeepSeekがV4.1-Flash-1214をMITライセンスのオープンウェイトモデルとして公開しました。デスクトップの自律操作機能を備えています。記事は、パラメータ規模とオープンウェイト構成で最も近い欧米の類似モデルとしてMetaの8160億パラメータのMuse Spark Openを挙げ、ソフトウェアエンジニアリング分野ではDeepSeekがSpark Openを上回るとしています。",
+      "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
     },
     {
       "tag": "model",
@@ -565,48 +608,6 @@
       "title": "デイビッド・サックス氏、オープンモデルは米国で「絶滅危惧種」と警告",
       "summary": "元ホワイトハウスAI・暗号資産担当で現在大統領科学技術諮問委員会共同議長のデイビッド・サックス氏が12月11日のAll-Inポッドキャストで、オープンモデルは米国で「最終的に規制により存在できなくなる」と述べた。NvidiaのCFOは米企業の「おそらく80%」がオープンモデルを利用しているとし、TRACE法は敵対国由来モデルを対象とする。",
       "url": "https://finance.yahoo.com/technology/ai/articles/open-models-endangered-species-washington-121813031.html"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.12.12",
-      "title": "VS Code 1.122でローカルLLM利用が可能に: GitHubサインイン不要のBYOKモード",
-      "summary": "VS Code 1.122にGitHubサインイン不要のBYOK機能が追加され、Ollamaなどのローカルモデルでチャット、ツール、MCPサーバーをオフライン利用可能に。ただしインライン補完への利用は引き続き不可。",
-      "url": "https://www.infoworld.com/article/4186817/using-visual-studio-codes-air-gapped-ai-model-mode.html"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.12.12",
-      "title": "Claude Codeの制限対策にローカルモデル活用：単純作業を自己ホストで処理",
-      "summary": "XDA Developersの筆者が、ファイルリネームや資料変換といった単純作業にClaudeの高性能モデルを使い制限を無駄に消費していたと振り返り、ローカルモデルで処理する運用を紹介している。",
-      "url": "https://www.xda-developers.com/kept-hitting-my-claude-code-limit-so-gave-the-boring-half-of-the-work-to-a-local-model/"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.12.12",
-      "title": "Qwen3-14Bが首位: 10B〜100B級オープンウェイトモデル150個をDL数でランキング",
-      "summary": "HackerNoonがTextModelsディレクトリの10B〜100B級オープンウェイトモデル184個のうち、30日間のHugging Face DL数上位150を公開。1位はQwen3-14Bで1280万DL。",
-      "url": "https://hackernoon.com/qwen3-14b-leads-top-150-open-weight-models-from-10b-to-100b-ranked-by-downloads"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.12.12",
-      "title": "PalantirとThinking Machines Labが提携、オープンウェイトモデル提供へ",
-      "summary": "PalantirがThinking Machines Labと提携。AIP経由でオープンウェイトモデル「Inkling」とファインチューニング基盤「Tinker」を商用顧客に提供し、チューニング済みモデルの重みとデータを顧客が所有できる。",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/palantir-partners-with-thinking-machines-lab-to-promote-open-weight-models/"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.12.12",
-      "title": "Ollama v0.40.22: MLX会話ページングとDeepSeek対応",
-      "summary": "Ollama v0.40.22が公開。MLXで非アクティブ会話をディスクに退避し再開時に復元。Apple製ハードでdeepseek-v4.1-flash（マルチモーダルMoE、100万トークンコンテキスト）に対応。",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.11",
-      "title": "NVIDIA、Nemotron 3/3.5の学習データ72データセットを公開",
-      "summary": "NVIDIAがNemotron 3 Nano、3 Super、3 Ultra、3.5 Super VLの学習データをHugging Faceで公開。7モデル関連の72データセットが入手可能で…",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
     }
   ]
 }
