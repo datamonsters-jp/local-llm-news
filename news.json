@@ -1,10 +1,9 @@
 {
-  "updated": "2026.12.16",
+  "updated": "2026.12.17",
   "ticker": [
-    "⚡ レノボ、1220億パラメータLLMが動く超小型PC発表",
-    "🟢 QVAC SDKがブラウザ内ローカルLLM推論に実験対応",
-    "💾 VRAMShareがAMD GPU対応、VRAM直接転送",
-    "🖥️ 長崎大学、gpt-ossで学内完結の生成AI基盤を構築"
+    "🔥 tokenizers v1.0.0、最大50倍高速化",
+    "💾 QVAC SDKがブラウザ内ローカルLLM推論に対応",
+    "🖥️ レノボ、1220億パラメーター級LLM動く超小型PC"
   ],
   "ranking_general": [
     {
@@ -533,12 +532,26 @@
   ],
   "featured": {
     "tag": "model",
-    "date": "2026.12.15",
-    "title": "NVIDIA、80億パラメータのオープンウェイト意思決定モデル「Nemotron 3.5 Decision」を発表",
-    "summary": "NVIDIAが12月16日、パラメータ数80億のオープンウェイト意思決定モデル「Nemotron 3.5 Decision」を発表した。AIエージェントにおける迅速な意思決定を目的としたモデルで、モデルルーティングや分類などのタスクへの適用が可能。ポストトレーニングによるカスタマイズにも対応している。",
-    "url": "https://www.techflowpost.com/ja-JP/newsletter/149936/nemotron-3-5-decision-ae9cfc7f9513c99c4b6f"
+    "date": "2026.12.17",
+    "title": "Perplexityがオープンウェイトのマルチエージェント研究システムHydraを公開",
+    "summary": "Perplexity Frontier Researchが、複数のLLMエージェントがチームでライブウェブ上の調査を行う強化学習システムHydraを公開した。12月16日付でHydra 1 Flashの重み、技術レポート、オープンソースのハーネスとCLIが含まれる。",
+    "url": "https://www.unite.ai/perplexity-releases-open-weight-hydra-for-multi-agent-web-research/"
   },
   "articles": [
+    {
+      "tag": "model",
+      "date": "2026.12.16",
+      "title": "NVIDIA、オープンウェイトの意思決定モデル「Nemotron 3.5 Decision」を公開",
+      "summary": "NVIDIAがオープンウェイトのAI意思決定モデル「Nemotron 3.5 Decision」を公開しました。モデルカードでは信頼度は正しさの確率ではないと警告され、低信頼度のケースは大きなモデルや人への引き継ぎが提案されています。",
+      "url": "https://www.msn.com/en-us/technology/hardware-and-devices/nvidia-nemotron-3-5-decision-ships-model-card-warns-confidence-is-not-probability-of-correctness/ar-AA2jEjD1"
+    },
+    {
+      "tag": "tool",
+      "date": "2026.12.16",
+      "title": "Hugging Face tokenizers v1.0.0リリース: 最大50倍高速化",
+      "summary": "Hugging Faceがトークナイザライブラリtokenizersのv1.0.0を公開。0.23比で最大50倍高速化し、99.99%のエンコードで同一トークンIDを維持。人気モデル5万件由来の3,611トークナイザで互換性を検証した。",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release"
+    },
     {
       "tag": "tool",
       "date": "2026.12.16",
@@ -552,6 +565,20 @@
       "title": "レノボ、1220億パラメーター級LLMが動く超小型PCを発表",
       "summary": "レノボがRyzen AI Max+ PRO 495搭載の超小型PC「ThinkCentre X Ultra」を発表。最大128GBメモリーで単体約1220億パラメーターのLLM実行に対応。4台クラスタリングで約3970億パラメーター超も検証済み。",
       "url": "https://news.yahoo.co.jp/articles/5ec706caaecdeb4429a23df2c5a9186e6a970395"
+    },
+    {
+      "tag": "tool",
+      "date": "2026.12.15",
+      "title": "Hugging FaceがDiffusers.js公開: ブラウザでローカル画像・動画・音楽生成",
+      "summary": "Hugging FaceがJSライブラリDiffusers.jsを公開。WebGPU対応ブラウザで拡散モデルをローカル実行し、画像・動画・音楽生成が可能。サーバーとAPIキー不要で、safetensorsやGGUFなどHubの形式のままモデルを読み込む。",
+      "url": "https://huggingface.co/blog/diffusersjs"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.15",
+      "title": "Gradium Phononの小型TTSモデル3種を公開、最軽量は11.5MB",
+      "summary": "GradiumがオープンソースのローカルTTS「Phonon」の小型モデル3種（4.5M/6.8M/13M）を公開。11.5MBからダウンロード可能で、9音声内蔵やカスタム音声対応。13Mは10月の31Mより誤り率と聴感で優位と報告。",
+      "url": "https://huggingface.co/blog/phonon-small"
     },
     {
       "tag": "model",
@@ -580,34 +607,6 @@
       "title": "Ollama v0.40.23リリース: Qwen MoE向けMetalカーネルや新モデル対応",
       "summary": "Ollama v0.40.23が公開。mlxrunnerでQwen MoEのルーティッドエキスパートMetalカーネルやQwen4・3.8 flash nextの疎注意向けQSA融合Metalカーネルを追加。",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.15",
-      "title": "DeepSeek V4.1-Flash-1214がMITライセンスのオープンウェイトで公開、デスクトップ自律操作に対応",
-      "summary": "DeepSeekがV4.1-Flash-1214をMITライセンスのオープンウェイトモデルとして公開しました。デスクトップの自律操作機能を備えています。記事は、パラメータ規模とオープンウェイト構成で最も近い欧米の類似モデルとしてMetaの8160億パラメータのMuse Spark Openを挙げ、ソフトウェアエンジニアリング分野ではDeepSeekがSpark Openを上回るとしています。",
-      "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.13",
-      "title": "DeepSeekが新モデルを発表: Huawei AscendチップとNVIDIA GPU併用で学習",
-      "summary": "DeepSeekが最新モデルをNVIDIA GPUとHuawei Ascendチップの併用で学習したと発表。Huaweiプロセッサ向けAI生成コードのテストや、再帰的な自己改善の探索も進めているとしています。",
-      "url": "https://economictimes.indiatimes.com/world/business/remember-when-deepseek-wiped-589-billion-off-nvidia-nvda-in-a-day-it-just-revealed-a-new-ai-model-trained-with-huawei-chips-alongside-nvidias-while-exploring-self-improving-ai/articleshow/136738887.cms"
-    },
-    {
-      "tag": "research",
-      "date": "2026.12.13",
-      "title": "Qwen4-35B-A3Bで文鎮化したHTC One M8を復旧",
-      "summary": "Redditユーザーが、2015年からブートループしていたHTC One M8を、検閲なしのQwen4-35B-A3BとHermes Agentで復旧。復旧モードへの移行以外はほぼ自動で進み、500Kコンテキストで75〜105トークン/秒を出したという。",
-      "url": "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.12.13",
-      "title": "デイビッド・サックス氏、オープンモデルは米国で「絶滅危惧種」と警告",
-      "summary": "元ホワイトハウスAI・暗号資産担当で現在大統領科学技術諮問委員会共同議長のデイビッド・サックス氏が12月11日のAll-Inポッドキャストで、オープンモデルは米国で「最終的に規制により存在できなくなる」と述べた。NvidiaのCFOは米企業の「おそらく80%」がオープンモデルを利用しているとし、TRACE法は敵対国由来モデルを対象とする。",
-      "url": "https://finance.yahoo.com/technology/ai/articles/open-models-endangered-species-washington-121813031.html"
     }
   ]
 }
