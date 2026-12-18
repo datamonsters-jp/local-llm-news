@@ -1,9 +1,11 @@
 {
-  "updated": "2026.12.17",
+  "updated": "2026.12.19",
   "ticker": [
-    "🔥 tokenizers v1.0.0、最大50倍高速化",
-    "💾 QVAC SDKがブラウザ内ローカルLLM推論に対応",
-    "🖥️ レノボ、1220億パラメーター級LLM動く超小型PC"
+    "⚡ Mistral 5プレビュー発表",
+    "🟢 Nanoは総95B・アクティブ7Bで1GPU動作",
+    "🔥 Ollama新バージョン、MolmoWeb2対応",
+    "💾 Voyage AI、ログ圧縮ツールilogsをOSS公開",
+    "🖥️ tokenizers v1.0.0、最大50倍高速化"
   ],
   "ranking_general": [
     {
@@ -532,12 +534,54 @@
   ],
   "featured": {
     "tag": "model",
-    "date": "2026.12.17",
-    "title": "Perplexityがオープンウェイトのマルチエージェント研究システムHydraを公開",
-    "summary": "Perplexity Frontier Researchが、複数のLLMエージェントがチームでライブウェブ上の調査を行う強化学習システムHydraを公開した。12月16日付でHydra 1 Flashの重み、技術レポート、オープンソースのハーネスとCLIが含まれる。",
-    "url": "https://www.unite.ai/perplexity-releases-open-weight-hydra-for-multi-agent-web-research/"
+    "date": "2026.12.18",
+    "title": "Mistral AIとNVIDIAが「Mistral 5」公開プレビューを発表、NanoとFlashの2モデル",
+    "summary": "Mistral AIがNVIDIAと協業し、次世代オープンウェイトモデルファミリー「Mistral 5」のプレビュー版を公開した。Nemotron Coalitionで共同事前学習し、事後学習はMistralが担当。Nanoは総95B・アクティブ7BでHopper GPU 1枚でローカル実行可能。Flashは総422B・アクティブ24B。",
+    "url": "https://mashdigi.com/intl/en/mistral-5-nvidia-open-weight-models/"
   },
   "articles": [
+    {
+      "tag": "tool",
+      "date": "2026.12.18",
+      "title": "Voyage AI、Qwen3ベースの圧縮ツールilogsを公開",
+      "summary": "Voyage AIがオープンソースのilogsを公開。Qwen3-0.6B-Baseを13層に削減・再学習し、エージェントログ1GBを約69MBに圧縮。gzip比1.4倍小さく34倍高速で、従来AI圧縮の数時間〜数週間を7分に短縮した。",
+      "url": "https://tech.yahoo.com/ai/meta-ai/articles/open-source-ai-tool-compresses-113000478.html"
+    },
+    {
+      "tag": "tool",
+      "date": "2026.12.18",
+      "title": "Ollama v0.40.24リリース: ブラウザエージェントMolmoWeb2対応",
+      "summary": "Ollama v0.40.24が公開。Ai2のオープンなブラウザエージェントMolmoWeb2（2B/4B/9B/27B）をローカル対応。Chrome拡張経由で動作し、Clef 2のWindows/Linux対応やQwen4のクラッシュ修正も含まれる。",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.18",
+      "title": "Granite Switch 4.1.2リリース: Decisionアダプタ改良",
+      "summary": "IBM GraniteがGranite Switch 4.1.2を公開。Granite 4.1 8B/30B向けDecisionアダプタを再訓練し、Jev Decision Indexで30B LoRAは53.8→67.6…",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+    },
+    {
+      "tag": "tool",
+      "date": "2026.12.18",
+      "title": "Ai2、Molmo 3をvLLMへ移植: 注意機構ベースの指差し・セグメンテーション対応",
+      "summary": "Ai2がVLM「Molmo 3」をvLLMへ移植した経緯を解説。テキストで座標を出す代わりにattentionベースの指差しヘッドとセグメンテーションヘッドで点とマスクを生成する新方式で、vLLMへの組み込みには多くの工夫が必要だったと報告。",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+    },
+    {
+      "tag": "trend",
+      "date": "2026.12.17",
+      "title": "Mistral、オープンウェイト新モデル「Mistral 5 Nano/Flash」公開",
+      "summary": "Mistralがオープンウェイト新モデル「Mistral 5 Nano」と「Mistral 5 Flash」を公開。Nanoは単純な大量クエリ向け、Flashは複雑な推論向けで、前フラッグシップ「Le Chonk」を上回る。",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.17",
+      "title": "Perplexityがオープンウェイトのマルチエージェント研究システムHydraを公開",
+      "summary": "Perplexity Frontier Researchが、複数のLLMエージェントがチームでライブウェブ上の調査を行う強化学習システムHydraを公開した。12月16日付でHydra 1 Flashの重み、技術レポート、オープンソースのハーネスとCLIが含まれる。",
+      "url": "https://www.unite.ai/perplexity-releases-open-weight-hydra-for-multi-agent-web-research/"
+    },
     {
       "tag": "model",
       "date": "2026.12.16",
@@ -565,48 +609,6 @@
       "title": "レノボ、1220億パラメーター級LLMが動く超小型PCを発表",
       "summary": "レノボがRyzen AI Max+ PRO 495搭載の超小型PC「ThinkCentre X Ultra」を発表。最大128GBメモリーで単体約1220億パラメーターのLLM実行に対応。4台クラスタリングで約3970億パラメーター超も検証済み。",
       "url": "https://news.yahoo.co.jp/articles/5ec706caaecdeb4429a23df2c5a9186e6a970395"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.12.15",
-      "title": "Hugging FaceがDiffusers.js公開: ブラウザでローカル画像・動画・音楽生成",
-      "summary": "Hugging FaceがJSライブラリDiffusers.jsを公開。WebGPU対応ブラウザで拡散モデルをローカル実行し、画像・動画・音楽生成が可能。サーバーとAPIキー不要で、safetensorsやGGUFなどHubの形式のままモデルを読み込む。",
-      "url": "https://huggingface.co/blog/diffusersjs"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.15",
-      "title": "Gradium Phononの小型TTSモデル3種を公開、最軽量は11.5MB",
-      "summary": "GradiumがオープンソースのローカルTTS「Phonon」の小型モデル3種（4.5M/6.8M/13M）を公開。11.5MBからダウンロード可能で、9音声内蔵やカスタム音声対応。13Mは10月の31Mより誤り率と聴感で優位と報告。",
-      "url": "https://huggingface.co/blog/phonon-small"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.15",
-      "title": "トルコ、国産オープンウェイトLLM「BILGE」を発表",
-      "summary": "トルコが自国開発のトルコ語大規模言語モデル「BILGE」を公開し、安全で独立したAIソリューションの実現を目指す。国営アナドル通信の報道によると、産業技術大臣メフメト・ファティ・カジュルが12月11日に言及した。",
-      "url": "https://www.msn.com/en-us/news/other/turkey-launches-open-weight-turkish-ai-model-bilge/ar-AA2jxM02"
-    },
-    {
-      "tag": "research",
-      "date": "2026.12.15",
-      "title": "VRAMShareがAMD GPU対応、GeForceとRadeon間でVRAM直接転送",
-      "summary": "オープンソースのVRAMShareが12月7日の更新でAMD製GPUに対応。Linux上でdma-bufを利用し、NVIDIAとAMDのGPU間でメインメモリを介さずVRAMの直接読み書きを可能にした。",
-      "url": "https://xenospectrum.com/vramshare-nvidia-amd-gpu-dmabuf/"
-    },
-    {
-      "tag": "trend",
-      "date": "2026.12.15",
-      "title": "長崎大学、gpt-ossを学内ワークステーション2台で運用するローカル生成AI基盤を構築",
-      "summary": "長崎大学が、個人情報を含む予防医学データベースから自然言語でデータ抽出できるよう、学内で完結する生成AI基盤を構築。OpenAIのオープンウェイトモデル「gpt-oss」をGB10搭載ワークステーション2台で動かし、200Gbps直結のクラスタを組んだ。",
-      "url": "https://it.impress.co.jp/articles/-/30117"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.12.15",
-      "title": "Ollama v0.40.23リリース: Qwen MoE向けMetalカーネルや新モデル対応",
-      "summary": "Ollama v0.40.23が公開。mlxrunnerでQwen MoEのルーティッドエキスパートMetalカーネルやQwen4・3.8 flash nextの疎注意向けQSA融合Metalカーネルを追加。",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0"
     }
   ]
 }
