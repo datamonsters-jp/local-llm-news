@@ -1,11 +1,10 @@
 {
-  "updated": "2026.12.19",
+  "updated": "2026.12.20",
   "ticker": [
-    "⚡ Mistral 5プレビュー発表",
-    "🟢 Nanoは総95B・アクティブ7Bで1GPU動作",
-    "🔥 Ollama新バージョン、MolmoWeb2対応",
-    "💾 Voyage AI、ログ圧縮ツールilogsをOSS公開",
-    "🖥️ tokenizers v1.0.0、最大50倍高速化"
+    "🟢 Mistral 5プレビュー公開、Nemotronベース",
+    "🔥 Ollama 0.40.25、NemoChonk等を追加",
+    "⚡ Muse Glimmer 1.5がQwen 4抜き最高峰",
+    "💾 Amazon、1.1兆パラのMoE「Ergo」重み公開"
   ],
   "ranking_general": [
     {
@@ -534,12 +533,47 @@
   ],
   "featured": {
     "tag": "model",
-    "date": "2026.12.18",
-    "title": "Mistral AIとNVIDIAが「Mistral 5」公開プレビューを発表、NanoとFlashの2モデル",
-    "summary": "Mistral AIがNVIDIAと協業し、次世代オープンウェイトモデルファミリー「Mistral 5」のプレビュー版を公開した。Nemotron Coalitionで共同事前学習し、事後学習はMistralが担当。Nanoは総95B・アクティブ7BでHopper GPU 1枚でローカル実行可能。Flashは総422B・アクティブ24B。",
-    "url": "https://mashdigi.com/intl/en/mistral-5-nvidia-open-weight-models/"
+    "date": "2026.12.19",
+    "title": "Mistral「Mistral 5」プレビュー公開、Nemotronベースで採用",
+    "summary": "Mistralがオープンモデル「Mistral 5」ファミリーのプレビューを公開した。FlashとNano（通称NemoChonk）の2種類で、NvidiaのNemotronモデルファミリーをベースにNemotron Coalitionを通じて共同事前学習された。Nanoは950億パラメータで平均的フロンティアモデルの約10分の1のサイズ。",
+    "url": "https://tech.yahoo.com/ai/meta-ai/articles/mistral-nemochonks-open-models-now-130000361.html"
   },
   "articles": [
+    {
+      "tag": "tool",
+      "date": "2026.12.20",
+      "title": "Ollama 0.40.25リリース: MLXランナー改善と新モデル追加",
+      "summary": "Ollama v0.40.25が公開。mlxrunnerの次ブロックドラフト検証や制御トークン処理を修正し、NemoChonk（Mistral 5）とmuse-glimmer-1.5を追加。ヘッドレスLinuxでブラウザ起動をスキップ。",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25"
+    },
+    {
+      "tag": "trend",
+      "date": "2026.12.20",
+      "title": "Anthropicを排除する「MIT + No Claude」ライセンス登場",
+      "summary": "Anthropicが次期Opusモデルで外部ユーザーのLLM事前学習研究支援を停止すると発表。これへの反応としてGitHubでMITNC-1.0ライセンスが公開された。",
+      "url": "https://officechai.com/ai/developers-release-mit-no-claude-license-that-bars-anthropic-from-using-their-code-after-company-restricts-pretraining-research-in-new-models/"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.19",
+      "title": "MetaのMuse Glimmer 1.5がQwen 4を抜きオープンウェイト最高峰の知能スコアに",
+      "summary": "MetaがApache 2.0ライセンスの30Bモデル「Muse Glimmer 1.5」を公開。Artificial AnalysisのIntelligence Index v5.1で31を記録しQwen 4の24を上回った。",
+      "url": "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/"
+    },
+    {
+      "tag": "model",
+      "date": "2026.12.19",
+      "title": "Amazon、1.1兆パラメータのコーディング向けLLM「Ergo」を重み公開",
+      "summary": "AWS re:InventでAmazonがコーディング向けLLM「Ergo」を発表。1.1兆パラメータのMoEで、重みはHugging Faceで商用再配布も可能なライセンスの下公開されました。",
+      "url": "https://www.rswebsols.com/news/amazon-launches-ergo-a-1-1-trillion-parameter-llm-for-coding/"
+    },
+    {
+      "tag": "hw",
+      "date": "2026.12.18",
+      "title": "AMD、Ryzen AI Max+ PRO 495でDeepSeek V4.1…",
+      "summary": "AMDの開発者ブログが、192GBユニファイドメモリのRyzen AI Max+ PRO 495でDeepSeek V4.1 Flashをローカル実行し32トークン/秒を報告。",
+      "url": "https://aiweekly.co/alerts/amd-blog-ryzen-ai-max-pro-495-runs-deepseek-v41-flash-locally-with-192gb"
+    },
     {
       "tag": "tool",
       "date": "2026.12.18",
@@ -569,46 +603,11 @@
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
     },
     {
-      "tag": "trend",
-      "date": "2026.12.17",
-      "title": "Mistral、オープンウェイト新モデル「Mistral 5 Nano/Flash」公開",
-      "summary": "Mistralがオープンウェイト新モデル「Mistral 5 Nano」と「Mistral 5 Flash」を公開。Nanoは単純な大量クエリ向け、Flashは複雑な推論向けで、前フラッグシップ「Le Chonk」を上回る。",
-      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
-    },
-    {
       "tag": "model",
-      "date": "2026.12.17",
-      "title": "Perplexityがオープンウェイトのマルチエージェント研究システムHydraを公開",
-      "summary": "Perplexity Frontier Researchが、複数のLLMエージェントがチームでライブウェブ上の調査を行う強化学習システムHydraを公開した。12月16日付でHydra 1 Flashの重み、技術レポート、オープンソースのハーネスとCLIが含まれる。",
-      "url": "https://www.unite.ai/perplexity-releases-open-weight-hydra-for-multi-agent-web-research/"
-    },
-    {
-      "tag": "model",
-      "date": "2026.12.16",
-      "title": "NVIDIA、オープンウェイトの意思決定モデル「Nemotron 3.5 Decision」を公開",
-      "summary": "NVIDIAがオープンウェイトのAI意思決定モデル「Nemotron 3.5 Decision」を公開しました。モデルカードでは信頼度は正しさの確率ではないと警告され、低信頼度のケースは大きなモデルや人への引き継ぎが提案されています。",
-      "url": "https://www.msn.com/en-us/technology/hardware-and-devices/nvidia-nemotron-3-5-decision-ships-model-card-warns-confidence-is-not-probability-of-correctness/ar-AA2jEjD1"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.12.16",
-      "title": "Hugging Face tokenizers v1.0.0リリース: 最大50倍高速化",
-      "summary": "Hugging Faceがトークナイザライブラリtokenizersのv1.0.0を公開。0.23比で最大50倍高速化し、99.99%のエンコードで同一トークンIDを維持。人気モデル5万件由来の3,611トークナイザで互換性を検証した。",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release"
-    },
-    {
-      "tag": "tool",
-      "date": "2026.12.16",
-      "title": "TetherのQVAC SDKがブラウザ内ローカルLLM推論を実験的に対応",
-      "summary": "TetherのQVAC SDK v0.27が、WebAssemblyとWebGPUによるWebアプリ内ローカルLLM推論を実験的に追加。VisionPsy2モデル（490M/850M）やSwift SDKも同梱。",
-      "url": "https://cryptobriefing.com/tether-qvac-sdk-local-llm-browser/"
-    },
-    {
-      "tag": "hw",
-      "date": "2026.12.16",
-      "title": "レノボ、1220億パラメーター級LLMが動く超小型PCを発表",
-      "summary": "レノボがRyzen AI Max+ PRO 495搭載の超小型PC「ThinkCentre X Ultra」を発表。最大128GBメモリーで単体約1220億パラメーターのLLM実行に対応。4台クラスタリングで約3970億パラメーター超も検証済み。",
-      "url": "https://news.yahoo.co.jp/articles/5ec706caaecdeb4429a23df2c5a9186e6a970395"
+      "date": "2026.12.18",
+      "title": "Mistral AIとNVIDIAが「Mistral 5」公開プレビューを発表、NanoとFlashの2モデル",
+      "summary": "Mistral AIがNVIDIAと協業し、次世代オープンウェイトモデルファミリー「Mistral 5」のプレビュー版を公開した。Nemotron Coalitionで共同事前学習し、事後学習はMistralが担当。Nanoは総95B・アクティブ7BでHopper GPU 1枚でローカル実行可能。Flashは総422B・アクティブ24B。",
+      "url": "https://mashdigi.com/intl/en/mistral-5-nvidia-open-weight-models/"
     }
   ]
 }
